@@ -167,3 +167,51 @@ class SimilarityAlgorithms:
         if not name1 or not name2:
             return False
         return SimilarityAlgorithms.soundex(name1) == SimilarityAlgorithms.soundex(name2)
+
+    # -------------------------------------------------------------------------
+    # 4. N-Gram Jaccard Similarity
+    # -------------------------------------------------------------------------
+    @staticmethod
+    def ngram_jaccard_similarity(s1: str, s2: str, n: int = 2) -> float:
+        """Compute character n-gram Jaccard similarity score."""
+        if not s1 and not s2:
+            return 1.0
+        if not s1 or not s2:
+            return 0.0
+
+        c1 = s1.lower().strip()
+        c2 = s2.lower().strip()
+        if c1 == c2:
+            return 1.0
+
+        if len(c1) < n or len(c2) < n:
+            return 1.0 if c1 == c2 else 0.0
+
+        ngrams1 = {c1[i : i + n] for i in range(len(c1) - n + 1)}
+        ngrams2 = {c2[i : i + n] for i in range(len(c2) - n + 1)}
+
+        intersection = len(ngrams1 & ngrams2)
+        union = len(ngrams1 | ngrams2)
+        return intersection / union if union > 0 else 0.0
+
+    # -------------------------------------------------------------------------
+    # 5. Composite Name Similarity
+    # -------------------------------------------------------------------------
+    @staticmethod
+    def composite_name_similarity(name1: str, name2: str) -> float:
+        """
+        Calculates blended name similarity incorporating Jaro-Winkler,
+        Levenshtein, and Phonetic Soundex match bonus.
+        """
+        if not name1 and not name2:
+            return 1.0
+        if not name1 or not name2:
+            return 0.0
+
+        jw = SimilarityAlgorithms.jaro_winkler_similarity(name1, name2)
+        lev = SimilarityAlgorithms.levenshtein_similarity(name1, name2)
+        soundex_bonus = 0.15 if SimilarityAlgorithms.soundex_match(name1, name2) else 0.0
+
+        # Weighted blend: 50% Jaro-Winkler, 35% Levenshtein, 15% Phonetic bonus
+        blended = (jw * 0.50) + (lev * 0.35) + soundex_bonus
+        return min(1.0, round(blended, 4))

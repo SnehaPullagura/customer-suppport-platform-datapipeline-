@@ -71,3 +71,15 @@ def test_probabilistic_multi_signal_matching():
     assert res.confidence_score >= 0.75
     assert "name_similarity" in res.signal_breakdown
     assert "address_similarity" in res.signal_breakdown
+
+
+def test_ngram_and_composite_name_similarity():
+    """Verify n-gram Jaccard and multi-signal composite name similarity scoring."""
+    # N-gram similarity on addresses/typos
+    sim = SimilarityAlgorithms.ngram_jaccard_similarity("123 Main Street", "123 Main St", n=2)
+    assert sim > 0.60
+    assert SimilarityAlgorithms.ngram_jaccard_similarity("exact", "exact") == 1.0
+
+    # Composite name similarity with phonetic bonus
+    comp_score = SimilarityAlgorithms.composite_name_similarity("Robert Smith", "Rupert Smyth")
+    assert comp_score >= 0.80
