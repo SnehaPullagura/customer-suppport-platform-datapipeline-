@@ -48,3 +48,13 @@ async def test_lineage_graph_and_impact_analysis(db_session):
     assert "Customer 360 Profiles" in node_names
     assert "High Value VIP Segment" in node_names
     assert "Klaviyo Marketing Sink" in node_names
+
+    # Compute Upstream Dependencies for the Sink
+    upstream = await LineageService.get_upstream_dependencies(session=db_session, target_node_key="sink_klaviyo")
+    assert upstream["total_upstream"] == 3
+    up_names = [item["name"] for item in upstream["upstream_nodes"]]
+    assert "HubSpot CRM Source" in up_names
+
+    # Verify no DAG cycles exist
+    cycles = await LineageService.detect_cycles(session=db_session)
+    assert len(cycles) == 0

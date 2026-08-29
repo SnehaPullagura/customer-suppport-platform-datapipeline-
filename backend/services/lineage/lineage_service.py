@@ -149,6 +149,58 @@ class LineageService:
         }
 
     @staticmethod
+    async def get_upstream_dependencies(
+        session: AsyncSession,
+        target_node_key: str,
+    ) -> Dict[str, Any]:
+        """Calculate upstream ancestors required to produce the given target node."""
+        graph_data = await LineageService.get_lineage_graph(session)
+        G = nx.DiGraph()
+
+        key_to_id = {n["key"]: n["id"] for n in graph_data["nodes"]}
+        id_to_node = {n["id"]: n for n in graph_data["nodes"]}
+
+        for n in graph_data["nodes"]:
+            G.add_node(n["id"], **n)
+
+        for e in graph_data["edges"]:
+            G.add_edge(e["source"], e["target"], **e)
+
+        target_id = key_to_id.get(target_node_key)
+        if not target_id or target_id not in G:
+            return {"target_key": target_node_key, "upstream_nodes": [], "total_upstream": 0}
+
+        ancestors = nx.ancestors(G, target_id)
+        upstream_items = [id_to_node[a_id] for a_id in ancestors if a_id in id_to_node]
+
+        return {
+            "target_key": target_node_key,
+            "total_upstream": len(upstream_items),
+            "upstream_nodes": upstream_items,
+        }
+
+    @staticmethod
+    async def detect_cycles(session: AsyncSession) -> List[List[str]]:
+        """Detect circular lineage dependencies in the DAG."""
+        graph_data = await LineageService.get_lineage_graph(session)
+        G = nx.DiGraph()
+
+        id_to_key = {n["id"]: n["key"] for n in graph_data["nodes"]}
+
+        for n in graph_data["nodes"]:
+            G.add_node(n["id"], **n)
+
+        for e in graph_data["edges"]:
+            G.add_edge(e["source"], e["target"], **e)
+
+        cycles = []
+        for cycle in nx.simple_cycles(G):
+            cycle_keys = [id_to_key.get(node_id, str(node_id)) for node_id in cycle]
+            cycles.append(cycle_keys)
+
+        return cycles
+
+    @staticmethod
     async def record_field_lineage(
         session: AsyncSession,
         target_entity: str,
@@ -168,3 +220,26 @@ class LineageService:
         session.add(mapping)
         await session.flush()
         return mapping
+
+    @staticmethod
+    async def get_field_lineage(
+        session: AsyncSession,
+        target_entity: Optional[str] = None,
+    ) -> List[Dict[str, Any]]:
+        """Retrieve column-level lineage mappings."""
+        query = select(FieldLineageMapping)
+        if target_entity:
+            query = query.where(FieldLineageMapping.target_entity == target_entity)
+        res = await session.execute(query)
+        mappings = res.scalars().all()
+        return [
+            {
+                "id": m.id,
+                "target_entity": m.target_entity,
+                "target_field": m.target_field,
+                "source_entity": m.source_entity,
+                "source_field": m.source_field,
+                "derivation_expression": m.derivation_expression,
+            }
+            for m in mappings
+        ]
