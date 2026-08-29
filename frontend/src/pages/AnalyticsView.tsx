@@ -25,9 +25,14 @@ export const AnalyticsView: React.FC = () => {
 
   return (
     <div className="space-y-6">
-      <div>
-        <h2 className="text-base font-bold text-white">Customer Analytics, Funnels & Cohort Retention</h2>
-        <p className="text-xs text-slate-300 mt-0.5">Real-time conversion analysis and monthly retention cohort heatmaps</p>
+      <div className="flex items-center space-x-3">
+        <div className="w-8 h-8 rounded-lg bg-brand-500/10 border border-brand-500/20 flex items-center justify-center text-brand-400">
+          <BarChart3 className="w-4 h-4" />
+        </div>
+        <div>
+          <h2 className="text-base font-bold text-white">Customer Analytics, Funnels & Cohort Retention</h2>
+          <p className="text-xs text-slate-300 mt-0.5">Real-time conversion analysis and monthly retention cohort heatmaps</p>
+        </div>
       </div>
 
       {/* E-Commerce Funnel */}
