@@ -67,3 +67,6 @@ desktop.ini
 *.sqlite
 *.sqlite3
 cdp_local.db
+
+*.zip
+*.tar.gz
