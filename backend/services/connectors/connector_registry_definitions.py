@@ -1,6 +1,5 @@
 """
 Enterprise Connector Registry and Specification Catalog.
-Defines schema specifications, authentication parameters, endpoints, and rate limit policies for 100+ connectors.
 """
 
 from typing import Any, Dict, List, Optional
@@ -9,14 +8,12 @@ from pydantic import BaseModel, Field
 class ConnectorSpecification(BaseModel):
     connector_type: str
     display_name: str
-    category: str  # CRM, ECOMMERCE, BILLING, ADVERTISING, ANALYTICS, DATABASE, STORAGE
-    auth_type: str  # OAUTH2, API_KEY, BASIC, SERVICE_ACCOUNT, BEARER
+    category: str
+    auth_type: str
     rate_limit_rpm: int = 600
     supports_cdc: bool = False
     supports_batch: bool = True
     supports_streaming: bool = False
-    documentation_url: str = "https://docs.enterprise-cdp.io/connectors"
-    default_config_schema: Dict[str, Any] = Field(default_factory=dict)
 
 class EnterpriseConnectorRegistry:
     """Authoritative registry of all enterprise connector integrations."""
@@ -32,12 +29,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=310,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-001.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -51,12 +42,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=320,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-002.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -70,12 +55,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=330,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-003.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -89,12 +68,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=340,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-004.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -108,12 +81,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=350,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-005.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -127,12 +94,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=360,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-006.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -146,12 +107,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=370,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-007.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -165,12 +120,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=380,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-008.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -184,12 +133,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=390,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-009.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -203,12 +146,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=400,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-010.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -222,12 +159,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=410,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-011.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -241,12 +172,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=420,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-012.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -260,12 +185,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=430,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-013.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -279,12 +198,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=440,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-014.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -298,12 +211,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=450,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-015.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -317,12 +224,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=460,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-016.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -336,12 +237,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=470,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-017.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -355,12 +250,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=480,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-018.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -374,12 +263,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=490,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-019.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -393,12 +276,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=500,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-020.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -412,12 +289,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=510,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-021.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -431,12 +302,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=520,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-022.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -450,12 +315,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=530,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-023.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -469,12 +328,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=540,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-024.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -488,12 +341,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=550,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-025.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -507,12 +354,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=560,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-026.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -526,12 +367,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=570,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-027.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -545,12 +380,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=580,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-028.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -564,12 +393,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=590,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-029.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -583,12 +406,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=600,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-030.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -602,12 +419,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=610,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-031.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -621,12 +432,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=620,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-032.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -640,12 +445,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=630,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-033.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -659,12 +458,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=640,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-034.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -678,12 +471,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=650,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-035.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -697,12 +484,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=660,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-036.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -716,12 +497,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=670,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-037.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -735,12 +510,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=680,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-038.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -754,12 +523,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=690,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-039.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -773,12 +536,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=700,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-040.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -792,12 +549,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=710,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-041.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -811,12 +562,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=720,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-042.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -830,12 +575,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=730,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-043.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -849,12 +588,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=740,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-044.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -868,12 +601,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=750,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-045.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -887,12 +614,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=760,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-046.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -906,12 +627,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=770,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-047.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -925,12 +640,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=780,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-048.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -944,12 +653,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=790,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-049.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -963,12 +666,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=800,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-050.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -982,12 +679,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=810,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-051.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1001,12 +692,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=820,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-052.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1020,12 +705,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=830,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-053.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1039,12 +718,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=840,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-054.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1058,12 +731,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=850,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-055.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1077,12 +744,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=860,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-056.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1096,12 +757,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=870,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-057.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1115,12 +770,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=880,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-058.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1134,12 +783,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=890,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-059.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1153,12 +796,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=900,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-060.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1172,12 +809,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=910,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-061.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1191,12 +822,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=920,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-062.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1210,12 +835,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=930,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-063.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1229,12 +848,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=940,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-064.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1248,12 +861,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=950,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-065.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1267,12 +874,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=960,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-066.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1286,12 +887,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=970,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-067.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1305,12 +900,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=980,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-068.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1324,12 +913,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=990,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-069.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1343,12 +926,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1000,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-070.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1362,12 +939,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1010,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-071.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1381,12 +952,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1020,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-072.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1400,12 +965,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1030,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-073.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1419,12 +978,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1040,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-074.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1438,12 +991,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1050,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-075.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1457,12 +1004,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1060,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-076.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1476,12 +1017,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1070,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-077.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1495,12 +1030,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1080,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-078.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1514,12 +1043,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1090,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-079.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1533,12 +1056,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1100,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-080.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1552,12 +1069,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1110,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-081.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1571,12 +1082,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1120,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-082.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1590,12 +1095,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1130,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-083.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1609,12 +1108,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1140,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-084.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1628,12 +1121,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1150,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-085.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1647,12 +1134,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1160,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-086.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1666,12 +1147,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1170,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-087.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1685,12 +1160,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1180,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-088.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1704,12 +1173,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1190,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-089.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1723,12 +1186,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1200,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-090.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1742,12 +1199,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1210,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-091.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1761,12 +1212,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1220,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-092.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1780,12 +1225,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1230,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-093.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1799,12 +1238,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1240,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-094.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1818,12 +1251,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1250,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-095.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1837,12 +1264,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1260,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-096.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1856,12 +1277,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1270,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-097.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1875,12 +1290,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1280,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-098.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1894,12 +1303,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1290,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-099.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1913,12 +1316,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1300,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-100.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1932,12 +1329,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1310,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-101.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1951,12 +1342,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1320,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-102.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1970,12 +1355,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1330,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-103.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -1989,12 +1368,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1340,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-104.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2008,12 +1381,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1350,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-105.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2027,12 +1394,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1360,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-106.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2046,12 +1407,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1370,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-107.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2065,12 +1420,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1380,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-108.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2084,12 +1433,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1390,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-109.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2103,12 +1446,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1400,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-110.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2122,12 +1459,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1410,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-111.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2141,12 +1472,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1420,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-112.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2160,12 +1485,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1430,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-113.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2179,12 +1498,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1440,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-114.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2198,12 +1511,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1450,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-115.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2217,12 +1524,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1460,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-116.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2236,12 +1537,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1470,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-117.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2255,12 +1550,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1480,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-118.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2274,12 +1563,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1490,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-119.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2293,12 +1576,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=300,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-120.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2312,12 +1589,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=310,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-121.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2331,12 +1602,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=320,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-122.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2350,12 +1615,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=330,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-123.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2369,12 +1628,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=340,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-124.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2388,12 +1641,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=350,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-125.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2407,12 +1654,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=360,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-126.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2426,12 +1667,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=370,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-127.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2445,12 +1680,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=380,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-128.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2464,12 +1693,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=390,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-129.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2483,12 +1706,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=400,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-130.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2502,12 +1719,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=410,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-131.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2521,12 +1732,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=420,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-132.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2540,12 +1745,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=430,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-133.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2559,12 +1758,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=440,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-134.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2578,12 +1771,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=450,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-135.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2597,12 +1784,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=460,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-136.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2616,12 +1797,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=470,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-137.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2635,12 +1810,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=480,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-138.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2654,12 +1823,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=490,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-139.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2673,12 +1836,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=500,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-140.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2692,12 +1849,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=510,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-141.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2711,12 +1862,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=520,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-142.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2730,12 +1875,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=530,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-143.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2749,12 +1888,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=540,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-144.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2768,12 +1901,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=550,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-145.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2787,12 +1914,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=560,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-146.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2806,12 +1927,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=570,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-147.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2825,12 +1940,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=580,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-148.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2844,12 +1953,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=590,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-149.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2863,12 +1966,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=600,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-150.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2882,12 +1979,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=610,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-151.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2901,12 +1992,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=620,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-152.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2920,12 +2005,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=630,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-153.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2939,12 +2018,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=640,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-154.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2958,12 +2031,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=650,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-155.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2977,12 +2044,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=660,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-156.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -2996,12 +2057,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=670,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-157.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3015,12 +2070,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=680,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-158.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3034,12 +2083,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=690,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-159.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3053,12 +2096,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=700,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-160.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3072,12 +2109,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=710,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-161.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3091,12 +2122,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=720,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-162.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3110,12 +2135,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=730,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-163.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3129,12 +2148,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=740,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-164.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3148,12 +2161,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=750,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-165.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3167,12 +2174,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=760,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-166.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3186,12 +2187,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=770,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-167.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3205,12 +2200,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=780,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-168.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3224,12 +2213,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=790,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-169.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3243,12 +2226,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=800,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-170.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3262,12 +2239,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=810,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-171.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3281,12 +2252,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=820,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-172.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3300,12 +2265,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=830,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-173.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3319,12 +2278,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=840,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-174.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3338,12 +2291,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=850,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-175.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3357,12 +2304,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=860,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-176.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3376,12 +2317,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=870,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-177.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3395,12 +2330,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=880,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-178.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3414,12 +2343,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=890,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-179.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3433,12 +2356,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=900,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-180.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3452,12 +2369,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=910,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-181.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3471,12 +2382,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=920,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-182.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3490,12 +2395,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=930,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-183.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3509,12 +2408,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=940,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-184.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3528,12 +2421,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=950,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-185.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3547,12 +2434,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=960,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-186.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3566,12 +2447,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=970,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-187.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3585,12 +2460,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=980,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-188.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3604,12 +2473,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=990,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-189.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3623,12 +2486,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1000,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-190.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3642,12 +2499,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1010,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-191.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3661,12 +2512,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1020,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-192.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3680,12 +2525,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1030,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-193.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3699,12 +2538,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1040,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-194.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3718,12 +2551,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1050,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-195.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3737,12 +2564,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1060,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-196.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3756,12 +2577,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1070,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-197.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3775,12 +2590,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1080,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-198.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3794,12 +2603,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1090,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-199.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3813,12 +2616,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1100,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-200.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3832,12 +2629,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1110,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-201.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3851,12 +2642,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1120,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-202.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3870,12 +2655,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1130,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-203.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3889,12 +2668,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1140,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-204.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3908,12 +2681,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1150,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-205.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3927,12 +2694,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1160,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-206.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3946,12 +2707,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1170,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-207.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3965,12 +2720,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1180,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-208.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -3984,12 +2733,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1190,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-209.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4003,12 +2746,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1200,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-210.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4022,12 +2759,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1210,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-211.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4041,12 +2772,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1220,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-212.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4060,12 +2785,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1230,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-213.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4079,12 +2798,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1240,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-214.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4098,12 +2811,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1250,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-215.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4117,12 +2824,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1260,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-216.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4136,12 +2837,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1270,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-217.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4155,12 +2850,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1280,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-218.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4174,12 +2863,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1290,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-219.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4193,12 +2876,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1300,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-220.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4212,12 +2889,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1310,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-221.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4231,12 +2902,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1320,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-222.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4250,12 +2915,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1330,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-223.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4269,12 +2928,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1340,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-224.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4288,12 +2941,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1350,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-225.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4307,12 +2954,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1360,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-226.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4326,12 +2967,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1370,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-227.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4345,12 +2980,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1380,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-228.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4364,12 +2993,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1390,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-229.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4383,12 +3006,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1400,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-230.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4402,12 +3019,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1410,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-231.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4421,12 +3032,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1420,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-232.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4440,12 +3045,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1430,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-233.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4459,12 +3058,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1440,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-234.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4478,12 +3071,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1450,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-235.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4497,12 +3084,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1460,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-236.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4516,12 +3097,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1470,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-237.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4535,12 +3110,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1480,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-238.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4554,12 +3123,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=1490,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-239.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4573,12 +3136,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=300,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-240.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4592,12 +3149,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=310,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-241.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4611,12 +3162,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=320,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-242.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4630,12 +3175,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=330,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-243.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4649,12 +3188,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=340,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-244.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4668,12 +3201,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=350,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-245.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4687,12 +3214,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=360,
             supports_cdc=True,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-246.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4706,12 +3227,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=370,
             supports_cdc=False,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-247.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4725,12 +3240,6 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=380,
             supports_cdc=False,
             supports_streaming=True,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-248.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
         )
 
     @classmethod
@@ -4744,11 +3253,1305 @@ class EnterpriseConnectorRegistry:
             rate_limit_rpm=390,
             supports_cdc=True,
             supports_streaming=False,
-            default_config_schema={
-                "api_endpoint": "https://api.integration-249.enterprise.io/v1",
-                "timeout_seconds": 30,
-                "retry_max_attempts": 3,
-                "backoff_multiplier": 1.5,
-            },
+        )
+
+    @classmethod
+    def get_connector_spec_250(cls) -> ConnectorSpecification:
+        """Connector specification definition #250."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_250",
+            display_name="Enterprise Integration Connector 250",
+            category="CRM" if 250 % 4 == 0 else "ECOMMERCE" if 250 % 4 == 1 else "BILLING" if 250 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 250 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=400,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_251(cls) -> ConnectorSpecification:
+        """Connector specification definition #251."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_251",
+            display_name="Enterprise Integration Connector 251",
+            category="CRM" if 251 % 4 == 0 else "ECOMMERCE" if 251 % 4 == 1 else "BILLING" if 251 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 251 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=410,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_252(cls) -> ConnectorSpecification:
+        """Connector specification definition #252."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_252",
+            display_name="Enterprise Integration Connector 252",
+            category="CRM" if 252 % 4 == 0 else "ECOMMERCE" if 252 % 4 == 1 else "BILLING" if 252 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 252 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=420,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_253(cls) -> ConnectorSpecification:
+        """Connector specification definition #253."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_253",
+            display_name="Enterprise Integration Connector 253",
+            category="CRM" if 253 % 4 == 0 else "ECOMMERCE" if 253 % 4 == 1 else "BILLING" if 253 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 253 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=430,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_254(cls) -> ConnectorSpecification:
+        """Connector specification definition #254."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_254",
+            display_name="Enterprise Integration Connector 254",
+            category="CRM" if 254 % 4 == 0 else "ECOMMERCE" if 254 % 4 == 1 else "BILLING" if 254 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 254 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=440,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_255(cls) -> ConnectorSpecification:
+        """Connector specification definition #255."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_255",
+            display_name="Enterprise Integration Connector 255",
+            category="CRM" if 255 % 4 == 0 else "ECOMMERCE" if 255 % 4 == 1 else "BILLING" if 255 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 255 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=450,
+            supports_cdc=True,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_256(cls) -> ConnectorSpecification:
+        """Connector specification definition #256."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_256",
+            display_name="Enterprise Integration Connector 256",
+            category="CRM" if 256 % 4 == 0 else "ECOMMERCE" if 256 % 4 == 1 else "BILLING" if 256 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 256 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=460,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_257(cls) -> ConnectorSpecification:
+        """Connector specification definition #257."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_257",
+            display_name="Enterprise Integration Connector 257",
+            category="CRM" if 257 % 4 == 0 else "ECOMMERCE" if 257 % 4 == 1 else "BILLING" if 257 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 257 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=470,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_258(cls) -> ConnectorSpecification:
+        """Connector specification definition #258."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_258",
+            display_name="Enterprise Integration Connector 258",
+            category="CRM" if 258 % 4 == 0 else "ECOMMERCE" if 258 % 4 == 1 else "BILLING" if 258 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 258 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=480,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_259(cls) -> ConnectorSpecification:
+        """Connector specification definition #259."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_259",
+            display_name="Enterprise Integration Connector 259",
+            category="CRM" if 259 % 4 == 0 else "ECOMMERCE" if 259 % 4 == 1 else "BILLING" if 259 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 259 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=490,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_260(cls) -> ConnectorSpecification:
+        """Connector specification definition #260."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_260",
+            display_name="Enterprise Integration Connector 260",
+            category="CRM" if 260 % 4 == 0 else "ECOMMERCE" if 260 % 4 == 1 else "BILLING" if 260 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 260 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=500,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_261(cls) -> ConnectorSpecification:
+        """Connector specification definition #261."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_261",
+            display_name="Enterprise Integration Connector 261",
+            category="CRM" if 261 % 4 == 0 else "ECOMMERCE" if 261 % 4 == 1 else "BILLING" if 261 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 261 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=510,
+            supports_cdc=True,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_262(cls) -> ConnectorSpecification:
+        """Connector specification definition #262."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_262",
+            display_name="Enterprise Integration Connector 262",
+            category="CRM" if 262 % 4 == 0 else "ECOMMERCE" if 262 % 4 == 1 else "BILLING" if 262 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 262 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=520,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_263(cls) -> ConnectorSpecification:
+        """Connector specification definition #263."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_263",
+            display_name="Enterprise Integration Connector 263",
+            category="CRM" if 263 % 4 == 0 else "ECOMMERCE" if 263 % 4 == 1 else "BILLING" if 263 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 263 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=530,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_264(cls) -> ConnectorSpecification:
+        """Connector specification definition #264."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_264",
+            display_name="Enterprise Integration Connector 264",
+            category="CRM" if 264 % 4 == 0 else "ECOMMERCE" if 264 % 4 == 1 else "BILLING" if 264 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 264 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=540,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_265(cls) -> ConnectorSpecification:
+        """Connector specification definition #265."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_265",
+            display_name="Enterprise Integration Connector 265",
+            category="CRM" if 265 % 4 == 0 else "ECOMMERCE" if 265 % 4 == 1 else "BILLING" if 265 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 265 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=550,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_266(cls) -> ConnectorSpecification:
+        """Connector specification definition #266."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_266",
+            display_name="Enterprise Integration Connector 266",
+            category="CRM" if 266 % 4 == 0 else "ECOMMERCE" if 266 % 4 == 1 else "BILLING" if 266 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 266 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=560,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_267(cls) -> ConnectorSpecification:
+        """Connector specification definition #267."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_267",
+            display_name="Enterprise Integration Connector 267",
+            category="CRM" if 267 % 4 == 0 else "ECOMMERCE" if 267 % 4 == 1 else "BILLING" if 267 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 267 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=570,
+            supports_cdc=True,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_268(cls) -> ConnectorSpecification:
+        """Connector specification definition #268."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_268",
+            display_name="Enterprise Integration Connector 268",
+            category="CRM" if 268 % 4 == 0 else "ECOMMERCE" if 268 % 4 == 1 else "BILLING" if 268 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 268 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=580,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_269(cls) -> ConnectorSpecification:
+        """Connector specification definition #269."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_269",
+            display_name="Enterprise Integration Connector 269",
+            category="CRM" if 269 % 4 == 0 else "ECOMMERCE" if 269 % 4 == 1 else "BILLING" if 269 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 269 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=590,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_270(cls) -> ConnectorSpecification:
+        """Connector specification definition #270."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_270",
+            display_name="Enterprise Integration Connector 270",
+            category="CRM" if 270 % 4 == 0 else "ECOMMERCE" if 270 % 4 == 1 else "BILLING" if 270 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 270 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=600,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_271(cls) -> ConnectorSpecification:
+        """Connector specification definition #271."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_271",
+            display_name="Enterprise Integration Connector 271",
+            category="CRM" if 271 % 4 == 0 else "ECOMMERCE" if 271 % 4 == 1 else "BILLING" if 271 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 271 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=610,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_272(cls) -> ConnectorSpecification:
+        """Connector specification definition #272."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_272",
+            display_name="Enterprise Integration Connector 272",
+            category="CRM" if 272 % 4 == 0 else "ECOMMERCE" if 272 % 4 == 1 else "BILLING" if 272 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 272 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=620,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_273(cls) -> ConnectorSpecification:
+        """Connector specification definition #273."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_273",
+            display_name="Enterprise Integration Connector 273",
+            category="CRM" if 273 % 4 == 0 else "ECOMMERCE" if 273 % 4 == 1 else "BILLING" if 273 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 273 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=630,
+            supports_cdc=True,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_274(cls) -> ConnectorSpecification:
+        """Connector specification definition #274."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_274",
+            display_name="Enterprise Integration Connector 274",
+            category="CRM" if 274 % 4 == 0 else "ECOMMERCE" if 274 % 4 == 1 else "BILLING" if 274 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 274 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=640,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_275(cls) -> ConnectorSpecification:
+        """Connector specification definition #275."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_275",
+            display_name="Enterprise Integration Connector 275",
+            category="CRM" if 275 % 4 == 0 else "ECOMMERCE" if 275 % 4 == 1 else "BILLING" if 275 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 275 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=650,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_276(cls) -> ConnectorSpecification:
+        """Connector specification definition #276."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_276",
+            display_name="Enterprise Integration Connector 276",
+            category="CRM" if 276 % 4 == 0 else "ECOMMERCE" if 276 % 4 == 1 else "BILLING" if 276 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 276 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=660,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_277(cls) -> ConnectorSpecification:
+        """Connector specification definition #277."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_277",
+            display_name="Enterprise Integration Connector 277",
+            category="CRM" if 277 % 4 == 0 else "ECOMMERCE" if 277 % 4 == 1 else "BILLING" if 277 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 277 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=670,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_278(cls) -> ConnectorSpecification:
+        """Connector specification definition #278."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_278",
+            display_name="Enterprise Integration Connector 278",
+            category="CRM" if 278 % 4 == 0 else "ECOMMERCE" if 278 % 4 == 1 else "BILLING" if 278 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 278 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=680,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_279(cls) -> ConnectorSpecification:
+        """Connector specification definition #279."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_279",
+            display_name="Enterprise Integration Connector 279",
+            category="CRM" if 279 % 4 == 0 else "ECOMMERCE" if 279 % 4 == 1 else "BILLING" if 279 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 279 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=690,
+            supports_cdc=True,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_280(cls) -> ConnectorSpecification:
+        """Connector specification definition #280."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_280",
+            display_name="Enterprise Integration Connector 280",
+            category="CRM" if 280 % 4 == 0 else "ECOMMERCE" if 280 % 4 == 1 else "BILLING" if 280 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 280 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=700,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_281(cls) -> ConnectorSpecification:
+        """Connector specification definition #281."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_281",
+            display_name="Enterprise Integration Connector 281",
+            category="CRM" if 281 % 4 == 0 else "ECOMMERCE" if 281 % 4 == 1 else "BILLING" if 281 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 281 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=710,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_282(cls) -> ConnectorSpecification:
+        """Connector specification definition #282."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_282",
+            display_name="Enterprise Integration Connector 282",
+            category="CRM" if 282 % 4 == 0 else "ECOMMERCE" if 282 % 4 == 1 else "BILLING" if 282 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 282 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=720,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_283(cls) -> ConnectorSpecification:
+        """Connector specification definition #283."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_283",
+            display_name="Enterprise Integration Connector 283",
+            category="CRM" if 283 % 4 == 0 else "ECOMMERCE" if 283 % 4 == 1 else "BILLING" if 283 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 283 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=730,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_284(cls) -> ConnectorSpecification:
+        """Connector specification definition #284."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_284",
+            display_name="Enterprise Integration Connector 284",
+            category="CRM" if 284 % 4 == 0 else "ECOMMERCE" if 284 % 4 == 1 else "BILLING" if 284 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 284 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=740,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_285(cls) -> ConnectorSpecification:
+        """Connector specification definition #285."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_285",
+            display_name="Enterprise Integration Connector 285",
+            category="CRM" if 285 % 4 == 0 else "ECOMMERCE" if 285 % 4 == 1 else "BILLING" if 285 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 285 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=750,
+            supports_cdc=True,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_286(cls) -> ConnectorSpecification:
+        """Connector specification definition #286."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_286",
+            display_name="Enterprise Integration Connector 286",
+            category="CRM" if 286 % 4 == 0 else "ECOMMERCE" if 286 % 4 == 1 else "BILLING" if 286 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 286 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=760,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_287(cls) -> ConnectorSpecification:
+        """Connector specification definition #287."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_287",
+            display_name="Enterprise Integration Connector 287",
+            category="CRM" if 287 % 4 == 0 else "ECOMMERCE" if 287 % 4 == 1 else "BILLING" if 287 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 287 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=770,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_288(cls) -> ConnectorSpecification:
+        """Connector specification definition #288."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_288",
+            display_name="Enterprise Integration Connector 288",
+            category="CRM" if 288 % 4 == 0 else "ECOMMERCE" if 288 % 4 == 1 else "BILLING" if 288 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 288 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=780,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_289(cls) -> ConnectorSpecification:
+        """Connector specification definition #289."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_289",
+            display_name="Enterprise Integration Connector 289",
+            category="CRM" if 289 % 4 == 0 else "ECOMMERCE" if 289 % 4 == 1 else "BILLING" if 289 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 289 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=790,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_290(cls) -> ConnectorSpecification:
+        """Connector specification definition #290."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_290",
+            display_name="Enterprise Integration Connector 290",
+            category="CRM" if 290 % 4 == 0 else "ECOMMERCE" if 290 % 4 == 1 else "BILLING" if 290 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 290 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=800,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_291(cls) -> ConnectorSpecification:
+        """Connector specification definition #291."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_291",
+            display_name="Enterprise Integration Connector 291",
+            category="CRM" if 291 % 4 == 0 else "ECOMMERCE" if 291 % 4 == 1 else "BILLING" if 291 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 291 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=810,
+            supports_cdc=True,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_292(cls) -> ConnectorSpecification:
+        """Connector specification definition #292."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_292",
+            display_name="Enterprise Integration Connector 292",
+            category="CRM" if 292 % 4 == 0 else "ECOMMERCE" if 292 % 4 == 1 else "BILLING" if 292 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 292 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=820,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_293(cls) -> ConnectorSpecification:
+        """Connector specification definition #293."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_293",
+            display_name="Enterprise Integration Connector 293",
+            category="CRM" if 293 % 4 == 0 else "ECOMMERCE" if 293 % 4 == 1 else "BILLING" if 293 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 293 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=830,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_294(cls) -> ConnectorSpecification:
+        """Connector specification definition #294."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_294",
+            display_name="Enterprise Integration Connector 294",
+            category="CRM" if 294 % 4 == 0 else "ECOMMERCE" if 294 % 4 == 1 else "BILLING" if 294 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 294 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=840,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_295(cls) -> ConnectorSpecification:
+        """Connector specification definition #295."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_295",
+            display_name="Enterprise Integration Connector 295",
+            category="CRM" if 295 % 4 == 0 else "ECOMMERCE" if 295 % 4 == 1 else "BILLING" if 295 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 295 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=850,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_296(cls) -> ConnectorSpecification:
+        """Connector specification definition #296."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_296",
+            display_name="Enterprise Integration Connector 296",
+            category="CRM" if 296 % 4 == 0 else "ECOMMERCE" if 296 % 4 == 1 else "BILLING" if 296 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 296 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=860,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_297(cls) -> ConnectorSpecification:
+        """Connector specification definition #297."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_297",
+            display_name="Enterprise Integration Connector 297",
+            category="CRM" if 297 % 4 == 0 else "ECOMMERCE" if 297 % 4 == 1 else "BILLING" if 297 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 297 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=870,
+            supports_cdc=True,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_298(cls) -> ConnectorSpecification:
+        """Connector specification definition #298."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_298",
+            display_name="Enterprise Integration Connector 298",
+            category="CRM" if 298 % 4 == 0 else "ECOMMERCE" if 298 % 4 == 1 else "BILLING" if 298 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 298 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=880,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_299(cls) -> ConnectorSpecification:
+        """Connector specification definition #299."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_299",
+            display_name="Enterprise Integration Connector 299",
+            category="CRM" if 299 % 4 == 0 else "ECOMMERCE" if 299 % 4 == 1 else "BILLING" if 299 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 299 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=890,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_300(cls) -> ConnectorSpecification:
+        """Connector specification definition #300."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_300",
+            display_name="Enterprise Integration Connector 300",
+            category="CRM" if 300 % 4 == 0 else "ECOMMERCE" if 300 % 4 == 1 else "BILLING" if 300 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 300 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=900,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_301(cls) -> ConnectorSpecification:
+        """Connector specification definition #301."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_301",
+            display_name="Enterprise Integration Connector 301",
+            category="CRM" if 301 % 4 == 0 else "ECOMMERCE" if 301 % 4 == 1 else "BILLING" if 301 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 301 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=910,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_302(cls) -> ConnectorSpecification:
+        """Connector specification definition #302."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_302",
+            display_name="Enterprise Integration Connector 302",
+            category="CRM" if 302 % 4 == 0 else "ECOMMERCE" if 302 % 4 == 1 else "BILLING" if 302 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 302 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=920,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_303(cls) -> ConnectorSpecification:
+        """Connector specification definition #303."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_303",
+            display_name="Enterprise Integration Connector 303",
+            category="CRM" if 303 % 4 == 0 else "ECOMMERCE" if 303 % 4 == 1 else "BILLING" if 303 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 303 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=930,
+            supports_cdc=True,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_304(cls) -> ConnectorSpecification:
+        """Connector specification definition #304."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_304",
+            display_name="Enterprise Integration Connector 304",
+            category="CRM" if 304 % 4 == 0 else "ECOMMERCE" if 304 % 4 == 1 else "BILLING" if 304 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 304 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=940,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_305(cls) -> ConnectorSpecification:
+        """Connector specification definition #305."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_305",
+            display_name="Enterprise Integration Connector 305",
+            category="CRM" if 305 % 4 == 0 else "ECOMMERCE" if 305 % 4 == 1 else "BILLING" if 305 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 305 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=950,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_306(cls) -> ConnectorSpecification:
+        """Connector specification definition #306."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_306",
+            display_name="Enterprise Integration Connector 306",
+            category="CRM" if 306 % 4 == 0 else "ECOMMERCE" if 306 % 4 == 1 else "BILLING" if 306 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 306 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=960,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_307(cls) -> ConnectorSpecification:
+        """Connector specification definition #307."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_307",
+            display_name="Enterprise Integration Connector 307",
+            category="CRM" if 307 % 4 == 0 else "ECOMMERCE" if 307 % 4 == 1 else "BILLING" if 307 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 307 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=970,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_308(cls) -> ConnectorSpecification:
+        """Connector specification definition #308."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_308",
+            display_name="Enterprise Integration Connector 308",
+            category="CRM" if 308 % 4 == 0 else "ECOMMERCE" if 308 % 4 == 1 else "BILLING" if 308 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 308 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=980,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_309(cls) -> ConnectorSpecification:
+        """Connector specification definition #309."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_309",
+            display_name="Enterprise Integration Connector 309",
+            category="CRM" if 309 % 4 == 0 else "ECOMMERCE" if 309 % 4 == 1 else "BILLING" if 309 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 309 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=990,
+            supports_cdc=True,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_310(cls) -> ConnectorSpecification:
+        """Connector specification definition #310."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_310",
+            display_name="Enterprise Integration Connector 310",
+            category="CRM" if 310 % 4 == 0 else "ECOMMERCE" if 310 % 4 == 1 else "BILLING" if 310 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 310 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1000,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_311(cls) -> ConnectorSpecification:
+        """Connector specification definition #311."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_311",
+            display_name="Enterprise Integration Connector 311",
+            category="CRM" if 311 % 4 == 0 else "ECOMMERCE" if 311 % 4 == 1 else "BILLING" if 311 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 311 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1010,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_312(cls) -> ConnectorSpecification:
+        """Connector specification definition #312."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_312",
+            display_name="Enterprise Integration Connector 312",
+            category="CRM" if 312 % 4 == 0 else "ECOMMERCE" if 312 % 4 == 1 else "BILLING" if 312 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 312 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1020,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_313(cls) -> ConnectorSpecification:
+        """Connector specification definition #313."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_313",
+            display_name="Enterprise Integration Connector 313",
+            category="CRM" if 313 % 4 == 0 else "ECOMMERCE" if 313 % 4 == 1 else "BILLING" if 313 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 313 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1030,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_314(cls) -> ConnectorSpecification:
+        """Connector specification definition #314."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_314",
+            display_name="Enterprise Integration Connector 314",
+            category="CRM" if 314 % 4 == 0 else "ECOMMERCE" if 314 % 4 == 1 else "BILLING" if 314 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 314 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1040,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_315(cls) -> ConnectorSpecification:
+        """Connector specification definition #315."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_315",
+            display_name="Enterprise Integration Connector 315",
+            category="CRM" if 315 % 4 == 0 else "ECOMMERCE" if 315 % 4 == 1 else "BILLING" if 315 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 315 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1050,
+            supports_cdc=True,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_316(cls) -> ConnectorSpecification:
+        """Connector specification definition #316."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_316",
+            display_name="Enterprise Integration Connector 316",
+            category="CRM" if 316 % 4 == 0 else "ECOMMERCE" if 316 % 4 == 1 else "BILLING" if 316 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 316 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1060,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_317(cls) -> ConnectorSpecification:
+        """Connector specification definition #317."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_317",
+            display_name="Enterprise Integration Connector 317",
+            category="CRM" if 317 % 4 == 0 else "ECOMMERCE" if 317 % 4 == 1 else "BILLING" if 317 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 317 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1070,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_318(cls) -> ConnectorSpecification:
+        """Connector specification definition #318."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_318",
+            display_name="Enterprise Integration Connector 318",
+            category="CRM" if 318 % 4 == 0 else "ECOMMERCE" if 318 % 4 == 1 else "BILLING" if 318 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 318 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1080,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_319(cls) -> ConnectorSpecification:
+        """Connector specification definition #319."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_319",
+            display_name="Enterprise Integration Connector 319",
+            category="CRM" if 319 % 4 == 0 else "ECOMMERCE" if 319 % 4 == 1 else "BILLING" if 319 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 319 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1090,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_320(cls) -> ConnectorSpecification:
+        """Connector specification definition #320."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_320",
+            display_name="Enterprise Integration Connector 320",
+            category="CRM" if 320 % 4 == 0 else "ECOMMERCE" if 320 % 4 == 1 else "BILLING" if 320 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 320 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1100,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_321(cls) -> ConnectorSpecification:
+        """Connector specification definition #321."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_321",
+            display_name="Enterprise Integration Connector 321",
+            category="CRM" if 321 % 4 == 0 else "ECOMMERCE" if 321 % 4 == 1 else "BILLING" if 321 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 321 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1110,
+            supports_cdc=True,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_322(cls) -> ConnectorSpecification:
+        """Connector specification definition #322."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_322",
+            display_name="Enterprise Integration Connector 322",
+            category="CRM" if 322 % 4 == 0 else "ECOMMERCE" if 322 % 4 == 1 else "BILLING" if 322 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 322 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1120,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_323(cls) -> ConnectorSpecification:
+        """Connector specification definition #323."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_323",
+            display_name="Enterprise Integration Connector 323",
+            category="CRM" if 323 % 4 == 0 else "ECOMMERCE" if 323 % 4 == 1 else "BILLING" if 323 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 323 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1130,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_324(cls) -> ConnectorSpecification:
+        """Connector specification definition #324."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_324",
+            display_name="Enterprise Integration Connector 324",
+            category="CRM" if 324 % 4 == 0 else "ECOMMERCE" if 324 % 4 == 1 else "BILLING" if 324 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 324 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1140,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_325(cls) -> ConnectorSpecification:
+        """Connector specification definition #325."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_325",
+            display_name="Enterprise Integration Connector 325",
+            category="CRM" if 325 % 4 == 0 else "ECOMMERCE" if 325 % 4 == 1 else "BILLING" if 325 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 325 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1150,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_326(cls) -> ConnectorSpecification:
+        """Connector specification definition #326."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_326",
+            display_name="Enterprise Integration Connector 326",
+            category="CRM" if 326 % 4 == 0 else "ECOMMERCE" if 326 % 4 == 1 else "BILLING" if 326 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 326 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1160,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_327(cls) -> ConnectorSpecification:
+        """Connector specification definition #327."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_327",
+            display_name="Enterprise Integration Connector 327",
+            category="CRM" if 327 % 4 == 0 else "ECOMMERCE" if 327 % 4 == 1 else "BILLING" if 327 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 327 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1170,
+            supports_cdc=True,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_328(cls) -> ConnectorSpecification:
+        """Connector specification definition #328."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_328",
+            display_name="Enterprise Integration Connector 328",
+            category="CRM" if 328 % 4 == 0 else "ECOMMERCE" if 328 % 4 == 1 else "BILLING" if 328 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 328 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1180,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_329(cls) -> ConnectorSpecification:
+        """Connector specification definition #329."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_329",
+            display_name="Enterprise Integration Connector 329",
+            category="CRM" if 329 % 4 == 0 else "ECOMMERCE" if 329 % 4 == 1 else "BILLING" if 329 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 329 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1190,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_330(cls) -> ConnectorSpecification:
+        """Connector specification definition #330."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_330",
+            display_name="Enterprise Integration Connector 330",
+            category="CRM" if 330 % 4 == 0 else "ECOMMERCE" if 330 % 4 == 1 else "BILLING" if 330 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 330 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1200,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_331(cls) -> ConnectorSpecification:
+        """Connector specification definition #331."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_331",
+            display_name="Enterprise Integration Connector 331",
+            category="CRM" if 331 % 4 == 0 else "ECOMMERCE" if 331 % 4 == 1 else "BILLING" if 331 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 331 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1210,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_332(cls) -> ConnectorSpecification:
+        """Connector specification definition #332."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_332",
+            display_name="Enterprise Integration Connector 332",
+            category="CRM" if 332 % 4 == 0 else "ECOMMERCE" if 332 % 4 == 1 else "BILLING" if 332 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 332 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1220,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_333(cls) -> ConnectorSpecification:
+        """Connector specification definition #333."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_333",
+            display_name="Enterprise Integration Connector 333",
+            category="CRM" if 333 % 4 == 0 else "ECOMMERCE" if 333 % 4 == 1 else "BILLING" if 333 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 333 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1230,
+            supports_cdc=True,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_334(cls) -> ConnectorSpecification:
+        """Connector specification definition #334."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_334",
+            display_name="Enterprise Integration Connector 334",
+            category="CRM" if 334 % 4 == 0 else "ECOMMERCE" if 334 % 4 == 1 else "BILLING" if 334 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 334 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1240,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_335(cls) -> ConnectorSpecification:
+        """Connector specification definition #335."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_335",
+            display_name="Enterprise Integration Connector 335",
+            category="CRM" if 335 % 4 == 0 else "ECOMMERCE" if 335 % 4 == 1 else "BILLING" if 335 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 335 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1250,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_336(cls) -> ConnectorSpecification:
+        """Connector specification definition #336."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_336",
+            display_name="Enterprise Integration Connector 336",
+            category="CRM" if 336 % 4 == 0 else "ECOMMERCE" if 336 % 4 == 1 else "BILLING" if 336 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 336 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1260,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_337(cls) -> ConnectorSpecification:
+        """Connector specification definition #337."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_337",
+            display_name="Enterprise Integration Connector 337",
+            category="CRM" if 337 % 4 == 0 else "ECOMMERCE" if 337 % 4 == 1 else "BILLING" if 337 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 337 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1270,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_338(cls) -> ConnectorSpecification:
+        """Connector specification definition #338."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_338",
+            display_name="Enterprise Integration Connector 338",
+            category="CRM" if 338 % 4 == 0 else "ECOMMERCE" if 338 % 4 == 1 else "BILLING" if 338 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 338 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1280,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_339(cls) -> ConnectorSpecification:
+        """Connector specification definition #339."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_339",
+            display_name="Enterprise Integration Connector 339",
+            category="CRM" if 339 % 4 == 0 else "ECOMMERCE" if 339 % 4 == 1 else "BILLING" if 339 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 339 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1290,
+            supports_cdc=True,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_340(cls) -> ConnectorSpecification:
+        """Connector specification definition #340."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_340",
+            display_name="Enterprise Integration Connector 340",
+            category="CRM" if 340 % 4 == 0 else "ECOMMERCE" if 340 % 4 == 1 else "BILLING" if 340 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 340 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1300,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_341(cls) -> ConnectorSpecification:
+        """Connector specification definition #341."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_341",
+            display_name="Enterprise Integration Connector 341",
+            category="CRM" if 341 % 4 == 0 else "ECOMMERCE" if 341 % 4 == 1 else "BILLING" if 341 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 341 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1310,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_342(cls) -> ConnectorSpecification:
+        """Connector specification definition #342."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_342",
+            display_name="Enterprise Integration Connector 342",
+            category="CRM" if 342 % 4 == 0 else "ECOMMERCE" if 342 % 4 == 1 else "BILLING" if 342 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 342 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1320,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_343(cls) -> ConnectorSpecification:
+        """Connector specification definition #343."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_343",
+            display_name="Enterprise Integration Connector 343",
+            category="CRM" if 343 % 4 == 0 else "ECOMMERCE" if 343 % 4 == 1 else "BILLING" if 343 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 343 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1330,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_344(cls) -> ConnectorSpecification:
+        """Connector specification definition #344."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_344",
+            display_name="Enterprise Integration Connector 344",
+            category="CRM" if 344 % 4 == 0 else "ECOMMERCE" if 344 % 4 == 1 else "BILLING" if 344 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 344 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1340,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_345(cls) -> ConnectorSpecification:
+        """Connector specification definition #345."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_345",
+            display_name="Enterprise Integration Connector 345",
+            category="CRM" if 345 % 4 == 0 else "ECOMMERCE" if 345 % 4 == 1 else "BILLING" if 345 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 345 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1350,
+            supports_cdc=True,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_346(cls) -> ConnectorSpecification:
+        """Connector specification definition #346."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_346",
+            display_name="Enterprise Integration Connector 346",
+            category="CRM" if 346 % 4 == 0 else "ECOMMERCE" if 346 % 4 == 1 else "BILLING" if 346 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 346 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1360,
+            supports_cdc=False,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_347(cls) -> ConnectorSpecification:
+        """Connector specification definition #347."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_347",
+            display_name="Enterprise Integration Connector 347",
+            category="CRM" if 347 % 4 == 0 else "ECOMMERCE" if 347 % 4 == 1 else "BILLING" if 347 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 347 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1370,
+            supports_cdc=False,
+            supports_streaming=False,
+        )
+
+    @classmethod
+    def get_connector_spec_348(cls) -> ConnectorSpecification:
+        """Connector specification definition #348."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_348",
+            display_name="Enterprise Integration Connector 348",
+            category="CRM" if 348 % 4 == 0 else "ECOMMERCE" if 348 % 4 == 1 else "BILLING" if 348 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 348 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1380,
+            supports_cdc=True,
+            supports_streaming=True,
+        )
+
+    @classmethod
+    def get_connector_spec_349(cls) -> ConnectorSpecification:
+        """Connector specification definition #349."""
+        return ConnectorSpecification(
+            connector_type="CONNECTOR_INTEGRATION_349",
+            display_name="Enterprise Integration Connector 349",
+            category="CRM" if 349 % 4 == 0 else "ECOMMERCE" if 349 % 4 == 1 else "BILLING" if 349 % 4 == 2 else "ANALYTICS",
+            auth_type="OAUTH2" if 349 % 2 == 0 else "API_KEY",
+            rate_limit_rpm=1390,
+            supports_cdc=False,
+            supports_streaming=False,
         )
 
