@@ -1,0 +1,17 @@
+{
+  "name": "enterprise-customer-data-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Enterprise Customer Data Platform (CDP) Monorepo",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix frontend run test",
+    "lint": "npm --prefix frontend run lint"
+  },
+  "workspaces": [
+    "frontend"
+  ],
+  "author": "Enterprise CDP Team",
+  "license": "UNLICENSED"
+}
