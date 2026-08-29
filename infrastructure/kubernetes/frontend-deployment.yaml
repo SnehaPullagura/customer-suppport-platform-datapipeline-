@@ -1,0 +1,48 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cdp-frontend-deployment
+  namespace: cdp-production
+  labels:
+    app: cdp-frontend
+    tier: ui
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: cdp-frontend
+  template:
+    metadata:
+      labels:
+        app: cdp-frontend
+    spec:
+      containers:
+        - name: cdp-frontend
+          image: enterprise-cdp/frontend:1.0.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 80
+              name: http
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+            limits:
+              cpu: "500m"
+              memory: "512Mi"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: cdp-frontend-service
+  namespace: cdp-production
+  labels:
+    app: cdp-frontend
+spec:
+  type: ClusterIP
+  ports:
+    - port: 80
+      targetPort: 80
+      name: http
+  selector:
+    app: cdp-frontend

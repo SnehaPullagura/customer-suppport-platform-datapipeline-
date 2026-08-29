@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IdentifyEventSchema",
+  "description": "Standard canonical contract for identity linkage and customer profile resolution",
+  "type": "object",
+  "required": ["event_type", "customer_id", "properties"],
+  "properties": {
+    "event_id": { "type": "string" },
+    "event_type": { "type": "string", "enum": ["identify"] },
+    "customer_id": { "type": "string" },
+    "anonymous_id": { "type": "string" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "properties": {
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "format": "email" },
+        "phone": { "type": "string" },
+        "first_name": { "type": "string" },
+        "last_name": { "type": "string" },
+        "crm_id": { "type": "string" },
+        "external_id": { "type": "string" },
+        "traits": { "type": "object" }
+      }
+    }
+  }
+}
