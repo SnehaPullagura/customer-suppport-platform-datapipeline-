@@ -99,7 +99,7 @@ async def seed_database() -> None:
 
         engineer_user = User(
             email="engineer@enterprise-cdp.io",
-            hashed_password=get_password_hash("Engineer123!"),
+            hashed_password=get_password_hash("Engineer123!Safe"),
             full_name="Lead Data Engineer",
             primary_role=UserRole.DATA_ENGINEER.value,
             is_superuser=False,
@@ -109,7 +109,7 @@ async def seed_database() -> None:
 
         marketing_user = User(
             email="marketing@enterprise-cdp.io",
-            hashed_password=get_password_hash("Marketing123!"),
+            hashed_password=get_password_hash("Marketing123!Safe"),
             full_name="Growth Marketing Manager",
             primary_role=UserRole.MARKETING_USER.value,
             is_superuser=False,
