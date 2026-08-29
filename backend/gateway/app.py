@@ -45,9 +45,19 @@ async def lifespan(app: FastAPI) -> AsyncGenerator[None, None]:
     """Application lifespan lifecycle manager: Boot up background services and teardown on shutdown."""
     logger.info(f"Starting {settings.APP_NAME} in [{settings.APP_ENV}] mode...")
 
-    # 1. Initialize Database Tables
+    # 1. Initialize Database Tables and Auto-Seed Demo Users
     try:
         await init_db()
+        from data.seeds.seed_data import seed_database
+        from backend.common.database import get_standalone_session
+        from sqlalchemy import select, func
+        from backend.models.auth import User
+        async with get_standalone_session() as session:
+            res = await session.execute(select(func.count(User.id)))
+            user_count = res.scalar() or 0
+            if user_count == 0:
+                logger.info("Empty database detected. Running automatic enterprise database seeder...")
+                await seed_database()
     except Exception as e:
         logger.error("Database initialization failed", extra={"error": str(e)})
 
