@@ -46,7 +46,7 @@ dist-ssr/
 
 # Environment & Secrets
 .env
-.env.*.local
+.env.*
 *.pem
 *.key
 *.cert
