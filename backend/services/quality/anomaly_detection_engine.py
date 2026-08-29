@@ -50,7 +50,7 @@ class StatisticalAnomalyDetector:
         values: List[float],
         multiplier: float = 1.5,
     ) -> List[Dict[str, Any]]:
-        """
+        r"""
         Identify values falling outside $[Q_1 - 1.5 \cdot \text{IQR}, Q_3 + 1.5 \cdot \text{IQR}]$.
         Robust against extreme historical outliers.
         """

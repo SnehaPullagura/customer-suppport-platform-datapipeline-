@@ -49,6 +49,52 @@ class DataQualityEngine:
         return round((populated_cells / total_cells) * 100.0, 2)
 
     @staticmethod
+    def evaluate_field_null_ratios(records: List[Dict[str, Any]], fields: List[str]) -> Dict[str, float]:
+        """Compute the null/empty ratio (0.0 to 1.0) for each field."""
+        if not records or not fields:
+            return {f: 0.0 for f in (fields or [])}
+
+        total_records = len(records)
+        null_ratios = {}
+        for f in fields:
+            null_count = sum(1 for r in records if r.get(f) is None or r.get(f) == "")
+            null_ratios[f] = round(null_count / total_records, 4)
+        return null_ratios
+
+    @staticmethod
+    def detect_numerical_outliers(
+        records: List[Dict[str, Any]], field: str, z_threshold: float = 3.0
+    ) -> List[Dict[str, Any]]:
+        """Identify records containing numerical outlier values using Z-score."""
+        from backend.services.quality.anomaly_detection_engine import StatisticalAnomalyDetector
+
+        valid_entries = []
+        for idx, r in enumerate(records):
+            val = r.get(field)
+            if val is not None and isinstance(val, (int, float)):
+                valid_entries.append((idx, float(val)))
+
+        if len(valid_entries) < 4:
+            return []
+
+        vals = [v for _, v in valid_entries]
+        anomalies = StatisticalAnomalyDetector.detect_zscore_anomalies(vals, threshold=z_threshold)
+
+        results = []
+        for a in anomalies:
+            orig_idx, orig_val = valid_entries[a["index"]]
+            results.append({
+                "record_index": orig_idx,
+                "field": field,
+                "value": orig_val,
+                "z_score": a["z_score"],
+                "mean": a["mean"],
+                "std_dev": a["std_dev"],
+                "severity": a["severity"],
+            })
+        return results
+
+    @staticmethod
     def evaluate_uniqueness(records: List[Dict[str, Any]], primary_key_field: str) -> float:
         """Percentage of unique records based on primary key identifier."""
         if not records:
