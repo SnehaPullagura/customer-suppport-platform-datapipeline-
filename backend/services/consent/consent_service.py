@@ -112,6 +112,61 @@ class ConsentService:
         return True
 
     @staticmethod
+    async def get_consent_history(
+        session: AsyncSession,
+        unified_customer_id: str,
+    ) -> List[Dict[str, Any]]:
+        """Retrieve chronological consent change audit history for regulatory compliance."""
+        res = await session.execute(
+            select(ConsentAuditRecord)
+            .where(ConsentAuditRecord.unified_customer_id == unified_customer_id)
+            .order_by(ConsentAuditRecord.changed_at.desc())
+        )
+        records = res.scalars().all()
+        return [
+            {
+                "id": r.id,
+                "unified_customer_id": r.unified_customer_id,
+                "purpose_code": r.purpose_code,
+                "previous_status": r.previous_status,
+                "new_status": r.new_status,
+                "changed_at": r.changed_at.isoformat() if r.changed_at else None,
+                "change_source": r.change_source,
+                "reason": r.reason,
+                "proof_payload": r.proof_payload,
+            }
+            for r in records
+        ]
+
+    @staticmethod
+    async def bulk_update_consent(
+        session: AsyncSession,
+        unified_customer_id: str,
+        consent_preferences: Dict[str, ConsentStatus],
+        collected_via: str = "PREFERENCE_CENTER",
+        change_source: str = "CUSTOMER_PORTAL",
+        reason: Optional[str] = None,
+        ip_address: Optional[str] = None,
+        user_agent: Optional[str] = None,
+    ) -> List[CustomerConsent]:
+        """Update multiple consent purpose preferences in a single transaction."""
+        results = []
+        for purpose_code, status in consent_preferences.items():
+            record = await ConsentService.update_consent(
+                session=session,
+                unified_customer_id=unified_customer_id,
+                purpose_code=purpose_code,
+                status=status,
+                collected_via=collected_via,
+                change_source=change_source,
+                reason=reason,
+                ip_address=ip_address,
+                user_agent=user_agent,
+            )
+            results.append(record)
+        return results
+
+    @staticmethod
     async def process_right_to_be_forgotten(
         session: AsyncSession,
         unified_customer_id: str,

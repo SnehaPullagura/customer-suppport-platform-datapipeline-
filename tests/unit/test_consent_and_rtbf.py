@@ -37,7 +37,27 @@ async def test_consent_preferences_and_gdpr_erasure(db_session):
     )
     assert is_granted is True
 
-    # 4. Execute GDPR Article 17 Right to be Forgotten (RTBF) erasure
+    # 4. Bulk update consent preferences
+    bulk_records = await ConsentService.bulk_update_consent(
+        session=db_session,
+        unified_customer_id="cust_gdpr_test_01",
+        consent_preferences={
+            "SMS_MARKETING": ConsentStatus.OPTED_OUT,
+            "ANALYTICS": ConsentStatus.OPTED_IN,
+        },
+        collected_via="PREFERENCE_CENTER",
+        ip_address="192.168.1.100",
+    )
+    assert len(bulk_records) == 2
+
+    # 5. Retrieve consent audit history
+    history = await ConsentService.get_consent_history(
+        session=db_session,
+        unified_customer_id="cust_gdpr_test_01",
+    )
+    assert len(history) >= 3
+
+    # 6. Execute GDPR Article 17 Right to be Forgotten (RTBF) erasure
     erasure_request = await ConsentService.process_right_to_be_forgotten(
         session=db_session,
         unified_customer_id="cust_gdpr_test_01",
