@@ -29,14 +29,21 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run Pytest Suite with Coverage
+        env:
+          APP_ENV: testing
+          DATABASE_URL: sqlite+aiosqlite:///:memory:
         run: |
-          python -m pytest tests/ -v --cov=backend
+          python -m pytest tests/ -v
 
       - name: Run Database Seeder
+        env:
+          APP_ENV: testing
         run: |
           python data/seeds/seed_data.py
 
       - name: Run Batch Ingestion Pipeline Verification
+        env:
+          APP_ENV: testing
         run: |
           python pipelines/batch/daily_crm_sync.py
 
@@ -51,12 +58,10 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: 'npm'
-          cache-dependency-path: frontend/package.json
 
       - name: Install Frontend Dependencies
         working-directory: ./frontend
-        run: npm install
+        run: npm install --include=optional
 
       - name: Type Check & Production Build
         working-directory: ./frontend
