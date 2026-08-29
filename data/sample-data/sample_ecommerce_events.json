@@ -1,0 +1,78 @@
+[
+  {
+    "event_type": "page_view",
+    "customer_id": "cust_100001",
+    "anonymous_id": "anon_web_991823",
+    "session_id": "sess_882910",
+    "timestamp": "2026-08-28T14:10:00Z",
+    "properties": {
+      "url": "https://store.enterprise.io/products/headphones",
+      "title": "Noise Canceling Headphones",
+      "referrer": "https://google.com/search",
+      "path": "/products/headphones"
+    },
+    "user_context": {
+      "ip": "73.189.44.12",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    }
+  },
+  {
+    "event_type": "product_view",
+    "customer_id": "cust_100001",
+    "session_id": "sess_882910",
+    "timestamp": "2026-08-28T14:12:15Z",
+    "properties": {
+      "product_id": "prod_101",
+      "product_name": "Wireless Noise-Canceling Headphones",
+      "category": "Electronics",
+      "price": 199.99,
+      "currency": "USD"
+    }
+  },
+  {
+    "event_type": "add_to_cart",
+    "customer_id": "cust_100001",
+    "session_id": "sess_882910",
+    "timestamp": "2026-08-28T14:15:30Z",
+    "properties": {
+      "product_id": "prod_101",
+      "product_name": "Wireless Noise-Canceling Headphones",
+      "quantity": 1,
+      "price": 199.99,
+      "cart_id": "cart_88219"
+    }
+  },
+  {
+    "event_type": "checkout_started",
+    "customer_id": "cust_100001",
+    "session_id": "sess_882910",
+    "timestamp": "2026-08-28T14:18:00Z",
+    "properties": {
+      "cart_id": "cart_88219",
+      "total_amount": 199.99,
+      "items_count": 1,
+      "currency": "USD"
+    }
+  },
+  {
+    "event_type": "purchase",
+    "customer_id": "cust_100001",
+    "session_id": "sess_882910",
+    "timestamp": "2026-08-28T14:20:45Z",
+    "properties": {
+      "order_id": "ord_990182",
+      "total_amount": 199.99,
+      "tax_amount": 18.00,
+      "shipping_amount": 0.00,
+      "currency": "USD",
+      "items": [
+        {
+          "product_id": "prod_101",
+          "name": "Wireless Noise-Canceling Headphones",
+          "quantity": 1,
+          "price": 199.99
+        }
+      ]
+    }
+  }
+]

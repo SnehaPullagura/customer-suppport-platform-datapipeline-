@@ -1,0 +1,11 @@
+customer_id,email,phone,first_name,last_name,company,lifecycle_stage,total_spend,orders_count,country,city,created_date
+CRM-1001,sarah.connor@cyberdyne.io,+14155550199,Sarah,Connor,Cyberdyne Systems,Customer,12540.00,18,United States,San Francisco,2025-01-15
+CRM-1002,john.wick@continental.com,+12125550144,John,Wick,Continental Hotels,Customer,45200.00,34,United States,New York,2024-11-20
+CRM-1003,ellen.ripley@weyland.corp,+13125550188,Ellen,Ripley,Weyland-Yutani,Lead,890.00,3,United States,Chicago,2025-06-10
+CRM-1004,tony.stark@starkindustries.com,+12125550199,Tony,Stark,Stark Industries,Customer,89400.00,52,United States,Malibu,2024-08-01
+CRM-1005,bruce.wayne@wayneenterprises.com,+16095550111,Bruce,Wayne,Wayne Enterprises,Customer,74300.00,41,United States,Gotham,2024-09-12
+CRM-1006,natasha.romanoff@shield.gov,+12025550177,Natasha,Romanoff,Strategic Homeland,Customer,15200.00,12,United States,Washington,2025-02-18
+CRM-1007,clark.kent@dailyplanet.com,+12125550155,Clark,Kent,Daily Planet,Lead,450.00,2,United States,Metropolis,2025-07-01
+CRM-1008,diana.prince@themyscira.gov,+12025550122,Diana,Prince,Antiquities Dept,Customer,21500.00,16,United States,Washington,2025-03-05
+CRM-1009,peter.parker@dailybugle.com,+17185550133,Peter,Parker,Freelance,Lead,180.00,1,United States,Queens,2025-08-14
+CRM-1010,wanda.maximoff@westview.org,+12015550166,Wanda,Maximoff,Westview Community,Customer,8400.00,7,United States,Westview,2025-04-22
