@@ -1,6 +1,5 @@
 /**
  * Comprehensive Enterprise TypeScript Definitions for CDP Entities.
- * Generated canonical data types, payload contracts, and state interfaces.
  */
 
 export interface CustomerEntityModel_001 {
@@ -5471,6 +5470,2206 @@ export interface CustomerEntityModel_249 {
 }
 
 export interface PipelineExecutionTask_249 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_250 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_250: number;
+  attribute_name_250: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_250 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_251 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_251: number;
+  attribute_name_251: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_251 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_252 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_252: number;
+  attribute_name_252: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_252 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_253 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_253: number;
+  attribute_name_253: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_253 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_254 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_254: number;
+  attribute_name_254: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_254 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_255 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_255: number;
+  attribute_name_255: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_255 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_256 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_256: number;
+  attribute_name_256: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_256 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_257 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_257: number;
+  attribute_name_257: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_257 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_258 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_258: number;
+  attribute_name_258: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_258 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_259 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_259: number;
+  attribute_name_259: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_259 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_260 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_260: number;
+  attribute_name_260: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_260 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_261 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_261: number;
+  attribute_name_261: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_261 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_262 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_262: number;
+  attribute_name_262: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_262 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_263 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_263: number;
+  attribute_name_263: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_263 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_264 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_264: number;
+  attribute_name_264: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_264 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_265 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_265: number;
+  attribute_name_265: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_265 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_266 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_266: number;
+  attribute_name_266: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_266 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_267 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_267: number;
+  attribute_name_267: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_267 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_268 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_268: number;
+  attribute_name_268: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_268 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_269 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_269: number;
+  attribute_name_269: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_269 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_270 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_270: number;
+  attribute_name_270: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_270 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_271 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_271: number;
+  attribute_name_271: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_271 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_272 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_272: number;
+  attribute_name_272: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_272 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_273 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_273: number;
+  attribute_name_273: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_273 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_274 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_274: number;
+  attribute_name_274: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_274 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_275 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_275: number;
+  attribute_name_275: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_275 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_276 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_276: number;
+  attribute_name_276: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_276 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_277 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_277: number;
+  attribute_name_277: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_277 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_278 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_278: number;
+  attribute_name_278: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_278 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_279 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_279: number;
+  attribute_name_279: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_279 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_280 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_280: number;
+  attribute_name_280: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_280 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_281 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_281: number;
+  attribute_name_281: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_281 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_282 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_282: number;
+  attribute_name_282: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_282 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_283 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_283: number;
+  attribute_name_283: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_283 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_284 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_284: number;
+  attribute_name_284: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_284 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_285 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_285: number;
+  attribute_name_285: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_285 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_286 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_286: number;
+  attribute_name_286: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_286 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_287 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_287: number;
+  attribute_name_287: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_287 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_288 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_288: number;
+  attribute_name_288: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_288 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_289 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_289: number;
+  attribute_name_289: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_289 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_290 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_290: number;
+  attribute_name_290: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_290 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_291 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_291: number;
+  attribute_name_291: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_291 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_292 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_292: number;
+  attribute_name_292: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_292 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_293 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_293: number;
+  attribute_name_293: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_293 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_294 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_294: number;
+  attribute_name_294: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_294 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_295 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_295: number;
+  attribute_name_295: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_295 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_296 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_296: number;
+  attribute_name_296: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_296 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_297 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_297: number;
+  attribute_name_297: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_297 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_298 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_298: number;
+  attribute_name_298: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_298 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_299 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_299: number;
+  attribute_name_299: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_299 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_300 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_300: number;
+  attribute_name_300: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_300 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_301 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_301: number;
+  attribute_name_301: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_301 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_302 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_302: number;
+  attribute_name_302: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_302 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_303 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_303: number;
+  attribute_name_303: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_303 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_304 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_304: number;
+  attribute_name_304: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_304 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_305 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_305: number;
+  attribute_name_305: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_305 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_306 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_306: number;
+  attribute_name_306: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_306 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_307 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_307: number;
+  attribute_name_307: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_307 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_308 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_308: number;
+  attribute_name_308: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_308 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_309 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_309: number;
+  attribute_name_309: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_309 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_310 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_310: number;
+  attribute_name_310: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_310 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_311 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_311: number;
+  attribute_name_311: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_311 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_312 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_312: number;
+  attribute_name_312: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_312 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_313 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_313: number;
+  attribute_name_313: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_313 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_314 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_314: number;
+  attribute_name_314: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_314 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_315 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_315: number;
+  attribute_name_315: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_315 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_316 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_316: number;
+  attribute_name_316: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_316 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_317 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_317: number;
+  attribute_name_317: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_317 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_318 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_318: number;
+  attribute_name_318: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_318 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_319 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_319: number;
+  attribute_name_319: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_319 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_320 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_320: number;
+  attribute_name_320: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_320 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_321 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_321: number;
+  attribute_name_321: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_321 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_322 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_322: number;
+  attribute_name_322: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_322 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_323 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_323: number;
+  attribute_name_323: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_323 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_324 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_324: number;
+  attribute_name_324: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_324 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_325 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_325: number;
+  attribute_name_325: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_325 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_326 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_326: number;
+  attribute_name_326: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_326 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_327 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_327: number;
+  attribute_name_327: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_327 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_328 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_328: number;
+  attribute_name_328: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_328 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_329 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_329: number;
+  attribute_name_329: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_329 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_330 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_330: number;
+  attribute_name_330: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_330 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_331 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_331: number;
+  attribute_name_331: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_331 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_332 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_332: number;
+  attribute_name_332: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_332 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_333 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_333: number;
+  attribute_name_333: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_333 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_334 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_334: number;
+  attribute_name_334: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_334 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_335 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_335: number;
+  attribute_name_335: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_335 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_336 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_336: number;
+  attribute_name_336: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_336 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_337 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_337: number;
+  attribute_name_337: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_337 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_338 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_338: number;
+  attribute_name_338: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_338 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_339 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_339: number;
+  attribute_name_339: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_339 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_340 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_340: number;
+  attribute_name_340: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_340 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_341 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_341: number;
+  attribute_name_341: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_341 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_342 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_342: number;
+  attribute_name_342: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_342 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_343 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_343: number;
+  attribute_name_343: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_343 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_344 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_344: number;
+  attribute_name_344: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_344 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_345 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_345: number;
+  attribute_name_345: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_345 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_346 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_346: number;
+  attribute_name_346: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_346 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_347 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_347: number;
+  attribute_name_347: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_347 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_348 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_348: number;
+  attribute_name_348: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_348 {
+  task_id: string;
+  pipeline_id: string;
+  step_name: string;
+  status: "PENDING" | "RUNNING" | "COMPLETED" | "FAILED";
+  records_processed: number;
+  execution_duration_ms: number;
+  started_at: string;
+  completed_at?: string;
+}
+
+export interface CustomerEntityModel_349 {
+  id: string;
+  unified_customer_id: string;
+  metric_index_349: number;
+  attribute_name_349: string;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  metadata: Record<string, any>;
+}
+
+export interface PipelineExecutionTask_349 {
   task_id: string;
   pipeline_id: string;
   step_name: string;

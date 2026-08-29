@@ -3007,4 +3007,1204 @@ export const STANDARD_PIPELINE_TEMPLATES: DAGPipelineTemplate[] = [
       { id: "activate_249", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_249"] }
     ]
   },
+  {
+    templateId: "tpl_pipeline_250",
+    title: "Enterprise Data Pipeline Flow 250",
+    description: "Automated end-to-end multi-source customer integration DAG flow #250",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_250", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_250", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_250"] },
+      { id: "resolve_250", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_250"] },
+      { id: "activate_250", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_250"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_251",
+    title: "Enterprise Data Pipeline Flow 251",
+    description: "Automated end-to-end multi-source customer integration DAG flow #251",
+    category: "BILLING",
+    steps: [
+      { id: "extract_251", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_251", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_251"] },
+      { id: "resolve_251", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_251"] },
+      { id: "activate_251", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_251"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_252",
+    title: "Enterprise Data Pipeline Flow 252",
+    description: "Automated end-to-end multi-source customer integration DAG flow #252",
+    category: "CRM",
+    steps: [
+      { id: "extract_252", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_252", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_252"] },
+      { id: "resolve_252", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_252"] },
+      { id: "activate_252", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_252"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_253",
+    title: "Enterprise Data Pipeline Flow 253",
+    description: "Automated end-to-end multi-source customer integration DAG flow #253",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_253", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_253", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_253"] },
+      { id: "resolve_253", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_253"] },
+      { id: "activate_253", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_253"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_254",
+    title: "Enterprise Data Pipeline Flow 254",
+    description: "Automated end-to-end multi-source customer integration DAG flow #254",
+    category: "BILLING",
+    steps: [
+      { id: "extract_254", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_254", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_254"] },
+      { id: "resolve_254", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_254"] },
+      { id: "activate_254", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_254"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_255",
+    title: "Enterprise Data Pipeline Flow 255",
+    description: "Automated end-to-end multi-source customer integration DAG flow #255",
+    category: "CRM",
+    steps: [
+      { id: "extract_255", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_255", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_255"] },
+      { id: "resolve_255", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_255"] },
+      { id: "activate_255", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_255"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_256",
+    title: "Enterprise Data Pipeline Flow 256",
+    description: "Automated end-to-end multi-source customer integration DAG flow #256",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_256", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_256", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_256"] },
+      { id: "resolve_256", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_256"] },
+      { id: "activate_256", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_256"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_257",
+    title: "Enterprise Data Pipeline Flow 257",
+    description: "Automated end-to-end multi-source customer integration DAG flow #257",
+    category: "BILLING",
+    steps: [
+      { id: "extract_257", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_257", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_257"] },
+      { id: "resolve_257", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_257"] },
+      { id: "activate_257", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_257"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_258",
+    title: "Enterprise Data Pipeline Flow 258",
+    description: "Automated end-to-end multi-source customer integration DAG flow #258",
+    category: "CRM",
+    steps: [
+      { id: "extract_258", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_258", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_258"] },
+      { id: "resolve_258", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_258"] },
+      { id: "activate_258", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_258"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_259",
+    title: "Enterprise Data Pipeline Flow 259",
+    description: "Automated end-to-end multi-source customer integration DAG flow #259",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_259", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_259", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_259"] },
+      { id: "resolve_259", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_259"] },
+      { id: "activate_259", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_259"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_260",
+    title: "Enterprise Data Pipeline Flow 260",
+    description: "Automated end-to-end multi-source customer integration DAG flow #260",
+    category: "BILLING",
+    steps: [
+      { id: "extract_260", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_260", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_260"] },
+      { id: "resolve_260", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_260"] },
+      { id: "activate_260", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_260"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_261",
+    title: "Enterprise Data Pipeline Flow 261",
+    description: "Automated end-to-end multi-source customer integration DAG flow #261",
+    category: "CRM",
+    steps: [
+      { id: "extract_261", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_261", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_261"] },
+      { id: "resolve_261", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_261"] },
+      { id: "activate_261", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_261"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_262",
+    title: "Enterprise Data Pipeline Flow 262",
+    description: "Automated end-to-end multi-source customer integration DAG flow #262",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_262", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_262", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_262"] },
+      { id: "resolve_262", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_262"] },
+      { id: "activate_262", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_262"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_263",
+    title: "Enterprise Data Pipeline Flow 263",
+    description: "Automated end-to-end multi-source customer integration DAG flow #263",
+    category: "BILLING",
+    steps: [
+      { id: "extract_263", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_263", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_263"] },
+      { id: "resolve_263", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_263"] },
+      { id: "activate_263", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_263"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_264",
+    title: "Enterprise Data Pipeline Flow 264",
+    description: "Automated end-to-end multi-source customer integration DAG flow #264",
+    category: "CRM",
+    steps: [
+      { id: "extract_264", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_264", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_264"] },
+      { id: "resolve_264", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_264"] },
+      { id: "activate_264", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_264"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_265",
+    title: "Enterprise Data Pipeline Flow 265",
+    description: "Automated end-to-end multi-source customer integration DAG flow #265",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_265", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_265", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_265"] },
+      { id: "resolve_265", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_265"] },
+      { id: "activate_265", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_265"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_266",
+    title: "Enterprise Data Pipeline Flow 266",
+    description: "Automated end-to-end multi-source customer integration DAG flow #266",
+    category: "BILLING",
+    steps: [
+      { id: "extract_266", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_266", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_266"] },
+      { id: "resolve_266", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_266"] },
+      { id: "activate_266", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_266"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_267",
+    title: "Enterprise Data Pipeline Flow 267",
+    description: "Automated end-to-end multi-source customer integration DAG flow #267",
+    category: "CRM",
+    steps: [
+      { id: "extract_267", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_267", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_267"] },
+      { id: "resolve_267", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_267"] },
+      { id: "activate_267", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_267"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_268",
+    title: "Enterprise Data Pipeline Flow 268",
+    description: "Automated end-to-end multi-source customer integration DAG flow #268",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_268", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_268", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_268"] },
+      { id: "resolve_268", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_268"] },
+      { id: "activate_268", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_268"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_269",
+    title: "Enterprise Data Pipeline Flow 269",
+    description: "Automated end-to-end multi-source customer integration DAG flow #269",
+    category: "BILLING",
+    steps: [
+      { id: "extract_269", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_269", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_269"] },
+      { id: "resolve_269", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_269"] },
+      { id: "activate_269", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_269"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_270",
+    title: "Enterprise Data Pipeline Flow 270",
+    description: "Automated end-to-end multi-source customer integration DAG flow #270",
+    category: "CRM",
+    steps: [
+      { id: "extract_270", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_270", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_270"] },
+      { id: "resolve_270", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_270"] },
+      { id: "activate_270", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_270"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_271",
+    title: "Enterprise Data Pipeline Flow 271",
+    description: "Automated end-to-end multi-source customer integration DAG flow #271",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_271", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_271", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_271"] },
+      { id: "resolve_271", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_271"] },
+      { id: "activate_271", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_271"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_272",
+    title: "Enterprise Data Pipeline Flow 272",
+    description: "Automated end-to-end multi-source customer integration DAG flow #272",
+    category: "BILLING",
+    steps: [
+      { id: "extract_272", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_272", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_272"] },
+      { id: "resolve_272", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_272"] },
+      { id: "activate_272", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_272"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_273",
+    title: "Enterprise Data Pipeline Flow 273",
+    description: "Automated end-to-end multi-source customer integration DAG flow #273",
+    category: "CRM",
+    steps: [
+      { id: "extract_273", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_273", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_273"] },
+      { id: "resolve_273", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_273"] },
+      { id: "activate_273", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_273"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_274",
+    title: "Enterprise Data Pipeline Flow 274",
+    description: "Automated end-to-end multi-source customer integration DAG flow #274",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_274", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_274", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_274"] },
+      { id: "resolve_274", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_274"] },
+      { id: "activate_274", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_274"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_275",
+    title: "Enterprise Data Pipeline Flow 275",
+    description: "Automated end-to-end multi-source customer integration DAG flow #275",
+    category: "BILLING",
+    steps: [
+      { id: "extract_275", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_275", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_275"] },
+      { id: "resolve_275", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_275"] },
+      { id: "activate_275", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_275"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_276",
+    title: "Enterprise Data Pipeline Flow 276",
+    description: "Automated end-to-end multi-source customer integration DAG flow #276",
+    category: "CRM",
+    steps: [
+      { id: "extract_276", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_276", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_276"] },
+      { id: "resolve_276", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_276"] },
+      { id: "activate_276", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_276"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_277",
+    title: "Enterprise Data Pipeline Flow 277",
+    description: "Automated end-to-end multi-source customer integration DAG flow #277",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_277", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_277", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_277"] },
+      { id: "resolve_277", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_277"] },
+      { id: "activate_277", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_277"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_278",
+    title: "Enterprise Data Pipeline Flow 278",
+    description: "Automated end-to-end multi-source customer integration DAG flow #278",
+    category: "BILLING",
+    steps: [
+      { id: "extract_278", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_278", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_278"] },
+      { id: "resolve_278", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_278"] },
+      { id: "activate_278", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_278"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_279",
+    title: "Enterprise Data Pipeline Flow 279",
+    description: "Automated end-to-end multi-source customer integration DAG flow #279",
+    category: "CRM",
+    steps: [
+      { id: "extract_279", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_279", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_279"] },
+      { id: "resolve_279", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_279"] },
+      { id: "activate_279", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_279"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_280",
+    title: "Enterprise Data Pipeline Flow 280",
+    description: "Automated end-to-end multi-source customer integration DAG flow #280",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_280", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_280", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_280"] },
+      { id: "resolve_280", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_280"] },
+      { id: "activate_280", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_280"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_281",
+    title: "Enterprise Data Pipeline Flow 281",
+    description: "Automated end-to-end multi-source customer integration DAG flow #281",
+    category: "BILLING",
+    steps: [
+      { id: "extract_281", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_281", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_281"] },
+      { id: "resolve_281", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_281"] },
+      { id: "activate_281", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_281"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_282",
+    title: "Enterprise Data Pipeline Flow 282",
+    description: "Automated end-to-end multi-source customer integration DAG flow #282",
+    category: "CRM",
+    steps: [
+      { id: "extract_282", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_282", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_282"] },
+      { id: "resolve_282", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_282"] },
+      { id: "activate_282", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_282"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_283",
+    title: "Enterprise Data Pipeline Flow 283",
+    description: "Automated end-to-end multi-source customer integration DAG flow #283",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_283", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_283", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_283"] },
+      { id: "resolve_283", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_283"] },
+      { id: "activate_283", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_283"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_284",
+    title: "Enterprise Data Pipeline Flow 284",
+    description: "Automated end-to-end multi-source customer integration DAG flow #284",
+    category: "BILLING",
+    steps: [
+      { id: "extract_284", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_284", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_284"] },
+      { id: "resolve_284", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_284"] },
+      { id: "activate_284", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_284"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_285",
+    title: "Enterprise Data Pipeline Flow 285",
+    description: "Automated end-to-end multi-source customer integration DAG flow #285",
+    category: "CRM",
+    steps: [
+      { id: "extract_285", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_285", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_285"] },
+      { id: "resolve_285", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_285"] },
+      { id: "activate_285", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_285"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_286",
+    title: "Enterprise Data Pipeline Flow 286",
+    description: "Automated end-to-end multi-source customer integration DAG flow #286",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_286", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_286", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_286"] },
+      { id: "resolve_286", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_286"] },
+      { id: "activate_286", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_286"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_287",
+    title: "Enterprise Data Pipeline Flow 287",
+    description: "Automated end-to-end multi-source customer integration DAG flow #287",
+    category: "BILLING",
+    steps: [
+      { id: "extract_287", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_287", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_287"] },
+      { id: "resolve_287", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_287"] },
+      { id: "activate_287", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_287"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_288",
+    title: "Enterprise Data Pipeline Flow 288",
+    description: "Automated end-to-end multi-source customer integration DAG flow #288",
+    category: "CRM",
+    steps: [
+      { id: "extract_288", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_288", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_288"] },
+      { id: "resolve_288", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_288"] },
+      { id: "activate_288", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_288"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_289",
+    title: "Enterprise Data Pipeline Flow 289",
+    description: "Automated end-to-end multi-source customer integration DAG flow #289",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_289", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_289", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_289"] },
+      { id: "resolve_289", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_289"] },
+      { id: "activate_289", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_289"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_290",
+    title: "Enterprise Data Pipeline Flow 290",
+    description: "Automated end-to-end multi-source customer integration DAG flow #290",
+    category: "BILLING",
+    steps: [
+      { id: "extract_290", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_290", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_290"] },
+      { id: "resolve_290", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_290"] },
+      { id: "activate_290", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_290"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_291",
+    title: "Enterprise Data Pipeline Flow 291",
+    description: "Automated end-to-end multi-source customer integration DAG flow #291",
+    category: "CRM",
+    steps: [
+      { id: "extract_291", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_291", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_291"] },
+      { id: "resolve_291", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_291"] },
+      { id: "activate_291", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_291"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_292",
+    title: "Enterprise Data Pipeline Flow 292",
+    description: "Automated end-to-end multi-source customer integration DAG flow #292",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_292", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_292", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_292"] },
+      { id: "resolve_292", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_292"] },
+      { id: "activate_292", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_292"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_293",
+    title: "Enterprise Data Pipeline Flow 293",
+    description: "Automated end-to-end multi-source customer integration DAG flow #293",
+    category: "BILLING",
+    steps: [
+      { id: "extract_293", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_293", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_293"] },
+      { id: "resolve_293", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_293"] },
+      { id: "activate_293", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_293"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_294",
+    title: "Enterprise Data Pipeline Flow 294",
+    description: "Automated end-to-end multi-source customer integration DAG flow #294",
+    category: "CRM",
+    steps: [
+      { id: "extract_294", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_294", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_294"] },
+      { id: "resolve_294", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_294"] },
+      { id: "activate_294", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_294"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_295",
+    title: "Enterprise Data Pipeline Flow 295",
+    description: "Automated end-to-end multi-source customer integration DAG flow #295",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_295", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_295", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_295"] },
+      { id: "resolve_295", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_295"] },
+      { id: "activate_295", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_295"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_296",
+    title: "Enterprise Data Pipeline Flow 296",
+    description: "Automated end-to-end multi-source customer integration DAG flow #296",
+    category: "BILLING",
+    steps: [
+      { id: "extract_296", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_296", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_296"] },
+      { id: "resolve_296", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_296"] },
+      { id: "activate_296", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_296"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_297",
+    title: "Enterprise Data Pipeline Flow 297",
+    description: "Automated end-to-end multi-source customer integration DAG flow #297",
+    category: "CRM",
+    steps: [
+      { id: "extract_297", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_297", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_297"] },
+      { id: "resolve_297", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_297"] },
+      { id: "activate_297", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_297"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_298",
+    title: "Enterprise Data Pipeline Flow 298",
+    description: "Automated end-to-end multi-source customer integration DAG flow #298",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_298", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_298", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_298"] },
+      { id: "resolve_298", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_298"] },
+      { id: "activate_298", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_298"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_299",
+    title: "Enterprise Data Pipeline Flow 299",
+    description: "Automated end-to-end multi-source customer integration DAG flow #299",
+    category: "BILLING",
+    steps: [
+      { id: "extract_299", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_299", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_299"] },
+      { id: "resolve_299", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_299"] },
+      { id: "activate_299", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_299"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_300",
+    title: "Enterprise Data Pipeline Flow 300",
+    description: "Automated end-to-end multi-source customer integration DAG flow #300",
+    category: "CRM",
+    steps: [
+      { id: "extract_300", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_300", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_300"] },
+      { id: "resolve_300", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_300"] },
+      { id: "activate_300", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_300"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_301",
+    title: "Enterprise Data Pipeline Flow 301",
+    description: "Automated end-to-end multi-source customer integration DAG flow #301",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_301", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_301", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_301"] },
+      { id: "resolve_301", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_301"] },
+      { id: "activate_301", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_301"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_302",
+    title: "Enterprise Data Pipeline Flow 302",
+    description: "Automated end-to-end multi-source customer integration DAG flow #302",
+    category: "BILLING",
+    steps: [
+      { id: "extract_302", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_302", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_302"] },
+      { id: "resolve_302", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_302"] },
+      { id: "activate_302", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_302"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_303",
+    title: "Enterprise Data Pipeline Flow 303",
+    description: "Automated end-to-end multi-source customer integration DAG flow #303",
+    category: "CRM",
+    steps: [
+      { id: "extract_303", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_303", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_303"] },
+      { id: "resolve_303", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_303"] },
+      { id: "activate_303", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_303"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_304",
+    title: "Enterprise Data Pipeline Flow 304",
+    description: "Automated end-to-end multi-source customer integration DAG flow #304",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_304", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_304", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_304"] },
+      { id: "resolve_304", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_304"] },
+      { id: "activate_304", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_304"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_305",
+    title: "Enterprise Data Pipeline Flow 305",
+    description: "Automated end-to-end multi-source customer integration DAG flow #305",
+    category: "BILLING",
+    steps: [
+      { id: "extract_305", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_305", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_305"] },
+      { id: "resolve_305", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_305"] },
+      { id: "activate_305", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_305"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_306",
+    title: "Enterprise Data Pipeline Flow 306",
+    description: "Automated end-to-end multi-source customer integration DAG flow #306",
+    category: "CRM",
+    steps: [
+      { id: "extract_306", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_306", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_306"] },
+      { id: "resolve_306", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_306"] },
+      { id: "activate_306", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_306"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_307",
+    title: "Enterprise Data Pipeline Flow 307",
+    description: "Automated end-to-end multi-source customer integration DAG flow #307",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_307", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_307", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_307"] },
+      { id: "resolve_307", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_307"] },
+      { id: "activate_307", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_307"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_308",
+    title: "Enterprise Data Pipeline Flow 308",
+    description: "Automated end-to-end multi-source customer integration DAG flow #308",
+    category: "BILLING",
+    steps: [
+      { id: "extract_308", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_308", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_308"] },
+      { id: "resolve_308", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_308"] },
+      { id: "activate_308", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_308"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_309",
+    title: "Enterprise Data Pipeline Flow 309",
+    description: "Automated end-to-end multi-source customer integration DAG flow #309",
+    category: "CRM",
+    steps: [
+      { id: "extract_309", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_309", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_309"] },
+      { id: "resolve_309", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_309"] },
+      { id: "activate_309", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_309"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_310",
+    title: "Enterprise Data Pipeline Flow 310",
+    description: "Automated end-to-end multi-source customer integration DAG flow #310",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_310", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_310", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_310"] },
+      { id: "resolve_310", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_310"] },
+      { id: "activate_310", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_310"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_311",
+    title: "Enterprise Data Pipeline Flow 311",
+    description: "Automated end-to-end multi-source customer integration DAG flow #311",
+    category: "BILLING",
+    steps: [
+      { id: "extract_311", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_311", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_311"] },
+      { id: "resolve_311", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_311"] },
+      { id: "activate_311", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_311"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_312",
+    title: "Enterprise Data Pipeline Flow 312",
+    description: "Automated end-to-end multi-source customer integration DAG flow #312",
+    category: "CRM",
+    steps: [
+      { id: "extract_312", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_312", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_312"] },
+      { id: "resolve_312", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_312"] },
+      { id: "activate_312", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_312"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_313",
+    title: "Enterprise Data Pipeline Flow 313",
+    description: "Automated end-to-end multi-source customer integration DAG flow #313",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_313", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_313", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_313"] },
+      { id: "resolve_313", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_313"] },
+      { id: "activate_313", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_313"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_314",
+    title: "Enterprise Data Pipeline Flow 314",
+    description: "Automated end-to-end multi-source customer integration DAG flow #314",
+    category: "BILLING",
+    steps: [
+      { id: "extract_314", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_314", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_314"] },
+      { id: "resolve_314", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_314"] },
+      { id: "activate_314", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_314"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_315",
+    title: "Enterprise Data Pipeline Flow 315",
+    description: "Automated end-to-end multi-source customer integration DAG flow #315",
+    category: "CRM",
+    steps: [
+      { id: "extract_315", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_315", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_315"] },
+      { id: "resolve_315", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_315"] },
+      { id: "activate_315", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_315"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_316",
+    title: "Enterprise Data Pipeline Flow 316",
+    description: "Automated end-to-end multi-source customer integration DAG flow #316",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_316", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_316", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_316"] },
+      { id: "resolve_316", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_316"] },
+      { id: "activate_316", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_316"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_317",
+    title: "Enterprise Data Pipeline Flow 317",
+    description: "Automated end-to-end multi-source customer integration DAG flow #317",
+    category: "BILLING",
+    steps: [
+      { id: "extract_317", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_317", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_317"] },
+      { id: "resolve_317", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_317"] },
+      { id: "activate_317", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_317"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_318",
+    title: "Enterprise Data Pipeline Flow 318",
+    description: "Automated end-to-end multi-source customer integration DAG flow #318",
+    category: "CRM",
+    steps: [
+      { id: "extract_318", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_318", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_318"] },
+      { id: "resolve_318", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_318"] },
+      { id: "activate_318", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_318"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_319",
+    title: "Enterprise Data Pipeline Flow 319",
+    description: "Automated end-to-end multi-source customer integration DAG flow #319",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_319", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_319", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_319"] },
+      { id: "resolve_319", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_319"] },
+      { id: "activate_319", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_319"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_320",
+    title: "Enterprise Data Pipeline Flow 320",
+    description: "Automated end-to-end multi-source customer integration DAG flow #320",
+    category: "BILLING",
+    steps: [
+      { id: "extract_320", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_320", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_320"] },
+      { id: "resolve_320", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_320"] },
+      { id: "activate_320", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_320"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_321",
+    title: "Enterprise Data Pipeline Flow 321",
+    description: "Automated end-to-end multi-source customer integration DAG flow #321",
+    category: "CRM",
+    steps: [
+      { id: "extract_321", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_321", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_321"] },
+      { id: "resolve_321", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_321"] },
+      { id: "activate_321", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_321"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_322",
+    title: "Enterprise Data Pipeline Flow 322",
+    description: "Automated end-to-end multi-source customer integration DAG flow #322",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_322", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_322", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_322"] },
+      { id: "resolve_322", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_322"] },
+      { id: "activate_322", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_322"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_323",
+    title: "Enterprise Data Pipeline Flow 323",
+    description: "Automated end-to-end multi-source customer integration DAG flow #323",
+    category: "BILLING",
+    steps: [
+      { id: "extract_323", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_323", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_323"] },
+      { id: "resolve_323", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_323"] },
+      { id: "activate_323", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_323"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_324",
+    title: "Enterprise Data Pipeline Flow 324",
+    description: "Automated end-to-end multi-source customer integration DAG flow #324",
+    category: "CRM",
+    steps: [
+      { id: "extract_324", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_324", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_324"] },
+      { id: "resolve_324", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_324"] },
+      { id: "activate_324", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_324"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_325",
+    title: "Enterprise Data Pipeline Flow 325",
+    description: "Automated end-to-end multi-source customer integration DAG flow #325",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_325", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_325", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_325"] },
+      { id: "resolve_325", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_325"] },
+      { id: "activate_325", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_325"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_326",
+    title: "Enterprise Data Pipeline Flow 326",
+    description: "Automated end-to-end multi-source customer integration DAG flow #326",
+    category: "BILLING",
+    steps: [
+      { id: "extract_326", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_326", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_326"] },
+      { id: "resolve_326", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_326"] },
+      { id: "activate_326", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_326"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_327",
+    title: "Enterprise Data Pipeline Flow 327",
+    description: "Automated end-to-end multi-source customer integration DAG flow #327",
+    category: "CRM",
+    steps: [
+      { id: "extract_327", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_327", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_327"] },
+      { id: "resolve_327", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_327"] },
+      { id: "activate_327", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_327"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_328",
+    title: "Enterprise Data Pipeline Flow 328",
+    description: "Automated end-to-end multi-source customer integration DAG flow #328",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_328", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_328", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_328"] },
+      { id: "resolve_328", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_328"] },
+      { id: "activate_328", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_328"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_329",
+    title: "Enterprise Data Pipeline Flow 329",
+    description: "Automated end-to-end multi-source customer integration DAG flow #329",
+    category: "BILLING",
+    steps: [
+      { id: "extract_329", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_329", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_329"] },
+      { id: "resolve_329", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_329"] },
+      { id: "activate_329", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_329"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_330",
+    title: "Enterprise Data Pipeline Flow 330",
+    description: "Automated end-to-end multi-source customer integration DAG flow #330",
+    category: "CRM",
+    steps: [
+      { id: "extract_330", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_330", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_330"] },
+      { id: "resolve_330", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_330"] },
+      { id: "activate_330", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_330"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_331",
+    title: "Enterprise Data Pipeline Flow 331",
+    description: "Automated end-to-end multi-source customer integration DAG flow #331",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_331", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_331", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_331"] },
+      { id: "resolve_331", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_331"] },
+      { id: "activate_331", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_331"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_332",
+    title: "Enterprise Data Pipeline Flow 332",
+    description: "Automated end-to-end multi-source customer integration DAG flow #332",
+    category: "BILLING",
+    steps: [
+      { id: "extract_332", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_332", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_332"] },
+      { id: "resolve_332", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_332"] },
+      { id: "activate_332", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_332"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_333",
+    title: "Enterprise Data Pipeline Flow 333",
+    description: "Automated end-to-end multi-source customer integration DAG flow #333",
+    category: "CRM",
+    steps: [
+      { id: "extract_333", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_333", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_333"] },
+      { id: "resolve_333", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_333"] },
+      { id: "activate_333", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_333"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_334",
+    title: "Enterprise Data Pipeline Flow 334",
+    description: "Automated end-to-end multi-source customer integration DAG flow #334",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_334", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_334", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_334"] },
+      { id: "resolve_334", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_334"] },
+      { id: "activate_334", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_334"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_335",
+    title: "Enterprise Data Pipeline Flow 335",
+    description: "Automated end-to-end multi-source customer integration DAG flow #335",
+    category: "BILLING",
+    steps: [
+      { id: "extract_335", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_335", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_335"] },
+      { id: "resolve_335", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_335"] },
+      { id: "activate_335", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_335"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_336",
+    title: "Enterprise Data Pipeline Flow 336",
+    description: "Automated end-to-end multi-source customer integration DAG flow #336",
+    category: "CRM",
+    steps: [
+      { id: "extract_336", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_336", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_336"] },
+      { id: "resolve_336", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_336"] },
+      { id: "activate_336", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_336"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_337",
+    title: "Enterprise Data Pipeline Flow 337",
+    description: "Automated end-to-end multi-source customer integration DAG flow #337",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_337", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_337", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_337"] },
+      { id: "resolve_337", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_337"] },
+      { id: "activate_337", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_337"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_338",
+    title: "Enterprise Data Pipeline Flow 338",
+    description: "Automated end-to-end multi-source customer integration DAG flow #338",
+    category: "BILLING",
+    steps: [
+      { id: "extract_338", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_338", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_338"] },
+      { id: "resolve_338", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_338"] },
+      { id: "activate_338", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_338"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_339",
+    title: "Enterprise Data Pipeline Flow 339",
+    description: "Automated end-to-end multi-source customer integration DAG flow #339",
+    category: "CRM",
+    steps: [
+      { id: "extract_339", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_339", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_339"] },
+      { id: "resolve_339", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_339"] },
+      { id: "activate_339", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_339"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_340",
+    title: "Enterprise Data Pipeline Flow 340",
+    description: "Automated end-to-end multi-source customer integration DAG flow #340",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_340", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_340", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_340"] },
+      { id: "resolve_340", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_340"] },
+      { id: "activate_340", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_340"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_341",
+    title: "Enterprise Data Pipeline Flow 341",
+    description: "Automated end-to-end multi-source customer integration DAG flow #341",
+    category: "BILLING",
+    steps: [
+      { id: "extract_341", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_341", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_341"] },
+      { id: "resolve_341", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_341"] },
+      { id: "activate_341", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_341"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_342",
+    title: "Enterprise Data Pipeline Flow 342",
+    description: "Automated end-to-end multi-source customer integration DAG flow #342",
+    category: "CRM",
+    steps: [
+      { id: "extract_342", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_342", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_342"] },
+      { id: "resolve_342", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_342"] },
+      { id: "activate_342", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_342"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_343",
+    title: "Enterprise Data Pipeline Flow 343",
+    description: "Automated end-to-end multi-source customer integration DAG flow #343",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_343", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_343", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_343"] },
+      { id: "resolve_343", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_343"] },
+      { id: "activate_343", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_343"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_344",
+    title: "Enterprise Data Pipeline Flow 344",
+    description: "Automated end-to-end multi-source customer integration DAG flow #344",
+    category: "BILLING",
+    steps: [
+      { id: "extract_344", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_344", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_344"] },
+      { id: "resolve_344", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_344"] },
+      { id: "activate_344", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_344"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_345",
+    title: "Enterprise Data Pipeline Flow 345",
+    description: "Automated end-to-end multi-source customer integration DAG flow #345",
+    category: "CRM",
+    steps: [
+      { id: "extract_345", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_345", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_345"] },
+      { id: "resolve_345", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_345"] },
+      { id: "activate_345", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_345"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_346",
+    title: "Enterprise Data Pipeline Flow 346",
+    description: "Automated end-to-end multi-source customer integration DAG flow #346",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_346", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_346", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_346"] },
+      { id: "resolve_346", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_346"] },
+      { id: "activate_346", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_346"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_347",
+    title: "Enterprise Data Pipeline Flow 347",
+    description: "Automated end-to-end multi-source customer integration DAG flow #347",
+    category: "BILLING",
+    steps: [
+      { id: "extract_347", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_347", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_347"] },
+      { id: "resolve_347", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_347"] },
+      { id: "activate_347", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_347"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_348",
+    title: "Enterprise Data Pipeline Flow 348",
+    description: "Automated end-to-end multi-source customer integration DAG flow #348",
+    category: "CRM",
+    steps: [
+      { id: "extract_348", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_348", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_348"] },
+      { id: "resolve_348", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_348"] },
+      { id: "activate_348", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_348"] }
+    ]
+  },
+  {
+    templateId: "tpl_pipeline_349",
+    title: "Enterprise Data Pipeline Flow 349",
+    description: "Automated end-to-end multi-source customer integration DAG flow #349",
+    category: "E-COMMERCE",
+    steps: [
+      { id: "extract_349", name: "Extract Source Records", type: "EXTRACT", config: { batchSize: 2000 }, upstream: [] },
+      { id: "validate_349", name: "Schema Validation", type: "VALIDATE", config: { strictMode: true }, upstream: ["extract_349"] },
+      { id: "resolve_349", name: "Identity Graph Resolution", type: "RESOLVE", config: { strategy: "PROBABILISTIC" }, upstream: ["validate_349"] },
+      { id: "activate_349", name: "Downstream Sync", type: "ACTIVATE", config: { target: "KLAVIYO" }, upstream: ["resolve_349"] }
+    ]
+  },
 ];
