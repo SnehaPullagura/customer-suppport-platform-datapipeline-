@@ -1,9 +1,7 @@
-"""
-FastAPI Middleware for Request Tracing, Correlation IDs, Execution Timing, and Standardized Error Envelopes.
-"""
-
+import re
 import time
 import uuid
+from typing import Any
 from fastapi import Request, Response
 from fastapi.responses import JSONResponse
 from starlette.middleware.base import BaseHTTPMiddleware
@@ -11,13 +9,32 @@ from starlette.middleware.base import BaseHTTPMiddleware
 from backend.common.exceptions import CDPException
 from backend.common.logging import logger
 
+SAFE_CORRELATION_ID_REGEX = re.compile(r"^[a-zA-Z0-9\-_]{1,64}$")
+
+
+def _inject_security_headers(headers: Any, correlation_id: str, duration_ms: int) -> None:
+    """Inject standard enterprise security and telemetry headers."""
+    headers["X-Correlation-ID"] = correlation_id
+    headers["X-Request-ID"] = correlation_id
+    headers["X-Response-Time"] = f"{duration_ms}ms"
+    headers["X-Content-Type-Options"] = "nosniff"
+    headers["X-Frame-Options"] = "DENY"
+    headers["X-XSS-Protection"] = "1; mode=block"
+    headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
+    headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=()"
+
 
 class RequestTracingMiddleware(BaseHTTPMiddleware):
     """Assigns unique correlation IDs, measures request latency, and injects security headers."""
 
     async def dispatch(self, request: Request, call_next) -> Response:
         start_time = time.perf_counter()
-        correlation_id = request.headers.get("X-Correlation-ID") or str(uuid.uuid4())
+        raw_corr_id = request.headers.get("X-Correlation-ID") or request.headers.get("X-Request-ID") or ""
+        if raw_corr_id and SAFE_CORRELATION_ID_REGEX.match(raw_corr_id):
+            correlation_id = raw_corr_id
+        else:
+            correlation_id = str(uuid.uuid4())
+
         request.state.correlation_id = correlation_id
 
         try:
@@ -25,11 +42,7 @@ class RequestTracingMiddleware(BaseHTTPMiddleware):
             duration_ms = int((time.perf_counter() - start_time) * 1000)
 
             # Response Headers
-            response.headers["X-Correlation-ID"] = correlation_id
-            response.headers["X-Response-Time"] = f"{duration_ms}ms"
-            response.headers["X-Content-Type-Options"] = "nosniff"
-            response.headers["X-Frame-Options"] = "DENY"
-            response.headers["X-XSS-Protection"] = "1; mode=block"
+            _inject_security_headers(response.headers, correlation_id, duration_ms)
 
             # Access log
             logger.info(
@@ -48,8 +61,7 @@ class RequestTracingMiddleware(BaseHTTPMiddleware):
                 status_code=cdp_err.status_code,
                 content=cdp_err.to_dict(),
             )
-            resp.headers["X-Correlation-ID"] = correlation_id
-            resp.headers["X-Response-Time"] = f"{duration_ms}ms"
+            _inject_security_headers(resp.headers, correlation_id, duration_ms)
             return resp
 
         except Exception as unhandled_err:
@@ -69,6 +81,5 @@ class RequestTracingMiddleware(BaseHTTPMiddleware):
                     }
                 },
             )
-            resp.headers["X-Correlation-ID"] = correlation_id
-            resp.headers["X-Response-Time"] = f"{duration_ms}ms"
+            _inject_security_headers(resp.headers, correlation_id, duration_ms)
             return resp

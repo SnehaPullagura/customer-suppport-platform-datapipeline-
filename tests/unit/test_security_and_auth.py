@@ -73,3 +73,23 @@ def test_api_key_generation_and_hashing():
     hash2 = hash_api_key(key1)
     assert hash1 == hash2
     assert hash1 != hash_api_key(key2)
+
+
+def test_middleware_security_headers_and_correlation():
+    """Verify security header helper injection and regex safety."""
+    from backend.gateway.middleware import _inject_security_headers, SAFE_CORRELATION_ID_REGEX
+
+    headers = {}
+    _inject_security_headers(headers, "corr-12345", 42)
+
+    assert headers["X-Correlation-ID"] == "corr-12345"
+    assert headers["X-Request-ID"] == "corr-12345"
+    assert headers["X-Response-Time"] == "42ms"
+    assert headers["X-Content-Type-Options"] == "nosniff"
+    assert headers["X-Frame-Options"] == "DENY"
+    assert headers["Referrer-Policy"] == "strict-origin-when-cross-origin"
+    assert "camera=()" in headers["Permissions-Policy"]
+
+    # Regex safety check
+    assert SAFE_CORRELATION_ID_REGEX.match("valid-corr_id-123") is not None
+    assert SAFE_CORRELATION_ID_REGEX.match("invalid\r\nCRLF-injection") is None
